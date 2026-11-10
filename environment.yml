@@ -1,0 +1,12 @@
+name: insp-wm
+channels:
+  - conda-forge
+  - aihabitat
+dependencies:
+  - python=3.9
+  - habitat-sim=0.3.3
+  - headless
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - numpy-quaternion
+  - pip

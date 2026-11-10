@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "robots": {
+    "ground": {
+      "radius_m": 0.5315072911974459,
+      "height_m": 1.399999976158142,
+      "bottom_m": 0.0,
+      "fits_declared_envelope": true
+    },
+    "air": {
+      "radius_m": 0.3136180023875715,
+      "fits_declared_envelope": true
+    }
+  },
+  "asset_sha256": {
+    "ugv_collision_aligned_v2.glb": "9b56b9e242dd31b75f04b757d32475db0772affad54ca2a80817972a30c0be08",
+    "uav.glb": "a7290c1528afaa3fc2633b4619c8d81b1d351de974d8a56e8823441dc69b00f7"
+  }
+}

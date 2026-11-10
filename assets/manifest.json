@@ -1,0 +1,8 @@
+{
+  "c919.stage_config.json": "c196cd5a985569c7569284bcff7d00488425dd7e41f16662e19d50708469e583",
+  "c919_apron.glb": "caceb004ee8485ef470d75c928a06fd6d909b82f2371f1107ad3f2e07e3f5e6c",
+  "collision.glb": "b6caf29722bed49ad653df74e93ca61c525f3452dd11dde3b32a6f497175ba57",
+  "collision_parts.npz": "f6ba428d2f5de7241c93e1f1b143b06b1bb0b4ad2987cd4c23dcb5245766143c",
+  "scene.json": "897cb73e582b113beca5484a9bf10e9548cdc35e67c0f14fcee622954a8db4e6",
+  "surface_labels.npz": "3fd165795c14e80c51df1ce24e31e1f9a1e290fc4a3843034e6dfd1c321ef837"
+}

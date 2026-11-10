@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "all_frames_decoded": true,
+  "resolution": [
+    1280,
+    840
+  ],
+  "decoded_frames": 165,
+  "duration": "00:00:20.63",
+  "sha256": "8979e5e026efaccfc357a2c521b1350a83010e1c418fe2b6130d210bfff12ada",
+  "scope": "video artifact integrity; task evidence is in execution audits"
+}

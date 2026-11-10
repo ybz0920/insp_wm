@@ -1,0 +1,22 @@
+{
+  "source_url": "https://www.comac.cc/fujian/c919acap_cn.pdf",
+  "source_title": "中国商飞 C919 用于机场计划的飞行特性手册",
+  "retrieved": "2026-11-09",
+  "visually_verified_pdf_pages": [31, 33, 34],
+  "dimension_drawing_revision": "02-02 DM003 2025-10-17",
+  "verified_dimensions_m": {
+    "length": 38.90, "wingspan": 35.80, "height": 11.95,
+    "fuselage_width": 3.96, "horizontal_tail_span": 12.60,
+    "nose_to_nose_gear": 5.28, "wheelbase": 13.47,
+    "main_gear_track": 7.62, "main_outer_wheel_span": 8.98,
+    "engine_axis_lateral_offset": 6.13, "nose_to_engine_front": 12.08
+  },
+  "STD_15C_source_clearance_ranges_m": {
+    "engine_bottom": [0.65, 0.77], "belly_bottom": [1.45, 1.56],
+    "vertical_tail_top": [11.88, 12.21], "fuselage_top": [5.98, 6.14]
+  },
+  "geometry_status": "public-dimension parametric approximation, not OEM CAD",
+  "modeled_clearance_choice": "nominal outer envelope plus selected low engine/belly clearances; not one exact loading configuration",
+  "inferred_not_measured": ["local fuselage section profiles", "wing chord, sweep and thickness approximation", "pylon and nacelle contours", "gear details", "cockpit, door and window visual markers"],
+  "apron_and_robot_dimensions": "engineering assumptions, not C919 manufacturer requirements"
+}

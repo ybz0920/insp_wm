@@ -1,0 +1,110 @@
+{
+  "task_version": "c919_whole_perimeter_nine_v1",
+  "safety_contract": {
+    "ground_margin": 2.0,
+    "air_margin": 2.0
+  },
+  "world_size": 8,
+  "global_batch": 512,
+  "parameters": 4189696,
+  "training_windows": 100307,
+  "steps": 2000,
+  "precision": "BF16",
+  "feedback_version": 7,
+  "hold_task_boundary": true,
+  "offline_metric_contract": "current-goal future with terminal hold",
+  "stage_sampling": {
+    "0": {
+      "unique_windows": 707,
+      "sampling_repeats": 6
+    },
+    "1": {
+      "unique_windows": 4355,
+      "sampling_repeats": 2
+    },
+    "2": {
+      "unique_windows": 5627,
+      "sampling_repeats": 2
+    },
+    "3": {
+      "unique_windows": 9872,
+      "sampling_repeats": 1
+    },
+    "4": {
+      "unique_windows": 8022,
+      "sampling_repeats": 2
+    },
+    "5": {
+      "unique_windows": 10799,
+      "sampling_repeats": 1
+    },
+    "6": {
+      "unique_windows": 9055,
+      "sampling_repeats": 1
+    },
+    "7": {
+      "unique_windows": 11324,
+      "sampling_repeats": 1
+    },
+    "8": {
+      "unique_windows": 3356,
+      "sampling_repeats": 3
+    },
+    "9": {
+      "unique_windows": 8939,
+      "sampling_repeats": 1
+    }
+  },
+  "motion_head_reset": false,
+  "learning_rate": 0.0001,
+  "air_geometric_projection": true,
+  "ground_geometric_projection": true,
+  "device_names": [
+    "NVIDIA GeForce RTX 5090",
+    "NVIDIA GeForce RTX 5090",
+    "NVIDIA GeForce RTX 5090",
+    "NVIDIA GeForce RTX 5090",
+    "NVIDIA GeForce RTX 5090",
+    "NVIDIA GeForce RTX 5090",
+    "NVIDIA GeForce RTX 5090",
+    "NVIDIA GeForce RTX 5090"
+  ],
+  "sos_warm_start": {
+    "source": "/data/ybz/inspection/sos_qualified_surface_20261022/dynamics_runs/task_surrogate_direct_s612_v1/best.pt",
+    "sha256": "c39cf298484ac54943d830c76a5d760ac57d1e525ab583227ae4c54b76cd060e",
+    "copied_parameters": [
+      "spatial.0.weight",
+      "spatial.0.bias",
+      "spatial.2.weight",
+      "spatial.2.bias",
+      "spatial.6.weight",
+      "spatial.6.bias",
+      "measure.weight",
+      "measure.bias",
+      "history.weight_ih_l0",
+      "history.weight_hh_l0",
+      "history.bias_ih_l0",
+      "history.bias_hh_l0"
+    ],
+    "note": "CNN/measurement/GRU warm start; raw-depth channel semantics differ from original residual/flag maps; all are fine-tuned"
+  },
+  "initial_checkpoint": "/data/ybz/inspection/sos_air_ground_mainline_20261109/training/whole_mainline_v7/best.pt",
+  "reused_tensor_count": 112,
+  "new_decoder": true,
+  "optimizer": "fresh AdamW and warmup/cosine; not exact resume",
+  "inputs": [
+    "past received paired depth and capture pose/age",
+    "current telemetry",
+    "nine targets and progress",
+    "active target",
+    "two safe terminal observation goals",
+    "known CAD boxes"
+  ],
+  "exclusions": [
+    "no expert route at inference",
+    "no trajectory library",
+    "no future observation",
+    "no A* path in policy input"
+  ],
+  "scope": "goal-conditioned direct joint short-horizon trajectories; task ordering and camera control remain shared rules"
+}

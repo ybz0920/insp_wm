@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "seed": 40048,
+  "split": "validation",
+  "task_version": "c919_whole_perimeter_nine_v1",
+  "evaluation_role": "fixed development case reused during iterative engineering; not independent generalization evidence",
+  "checkpoint": "checkpoints/v8/planner.pt",
+  "checkpoint_sha256": "35067c47a0c2c852d7bd604513a568974ad94eb59d5ef00db04b936bee3a4649",
+  "targets_completed": 9,
+  "stage": 9,
+  "duration_s": 328.8,
+  "cap_s": 900.0,
+  "safety_rejections": [
+    0,
+    0
+  ],
+  "min_peer_centres_m": 7.318120739066823,
+  "AStar_search_calls": 0,
+  "AStar_fallback_steps": 0,
+  "inference_ms_median": 102.93977335095406,
+  "inference_ms_p95": 106.5575631801039,
+  "direct_joint_trajectory_shape": [
+    24,
+    2,
+    3
+  ],
+  "horizon_s": 4.8,
+  "execute_first_s": 0.2,
+  "feedback_version": 7,
+  "air_decoder_geometric_projection": true,
+  "air_constraint_infeasible": {
+    "first_step": 0,
+    "horizons": 0,
+    "total_horizon_steps": 0
+  },
+  "ground_decoder_geometric_projection": true,
+  "ground_constraint_infeasible": {
+    "first_step": 0,
+    "horizons": 0,
+    "total_horizon_steps": 0
+  },
+  "ground_braking_heading": "held during nonzero braking translation; pivot permitted at rest",
+  "shared_rules": [
+    "task stage/order and safe observation goals",
+    "target-tracking camera controller",
+    "geometric safety rejection/braking",
+    "terminal braking within 0.25m"
+  ],
+  "scope": "learned goal-conditioned trajectories, not fully learned mission scheduling or flight dynamics",
+  "wall_s": 190.17868304252625
+}

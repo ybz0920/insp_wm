@@ -1,0 +1,331 @@
+{
+  "targets": [
+    {
+      "id": "nacelle_0",
+      "group": "nacelle",
+      "component": "left_nacelle",
+      "center": [
+        4.3,
+        2.0,
+        -7.48
+      ],
+      "normal": [
+        0.0,
+        -0.049067674327420374,
+        -0.9987954562051722
+      ],
+      "patch_radius_m": 0.18,
+      "ground_candidate_camera": [
+        5.3,
+        1.4,
+        -10
+      ],
+      "air_candidate_camera": [
+        5.3,
+        3.0,
+        -10
+      ],
+      "geometric_ground_eligible": true,
+      "geometric_air_eligible": true
+    },
+    {
+      "id": "nacelle_1",
+      "group": "nacelle",
+      "component": "left_nacelle",
+      "center": [
+        5.3,
+        2.0,
+        -7.48
+      ],
+      "normal": [
+        0.0,
+        0.049067674327420374,
+        -0.9987954562051722
+      ],
+      "patch_radius_m": 0.18,
+      "ground_candidate_camera": [
+        5.3,
+        1.4,
+        -10
+      ],
+      "air_candidate_camera": [
+        5.3,
+        3.0,
+        -10
+      ],
+      "geometric_ground_eligible": true,
+      "geometric_air_eligible": true
+    },
+    {
+      "id": "nacelle_2",
+      "group": "nacelle",
+      "component": "left_nacelle",
+      "center": [
+        6.3,
+        2.0,
+        -7.48
+      ],
+      "normal": [
+        0.0,
+        0.049067674327420374,
+        -0.9987954562051722
+      ],
+      "patch_radius_m": 0.18,
+      "ground_candidate_camera": [
+        5.3,
+        1.4,
+        -10
+      ],
+      "air_candidate_camera": [
+        5.3,
+        3.0,
+        -10
+      ],
+      "geometric_ground_eligible": true,
+      "geometric_air_eligible": true
+    },
+    {
+      "id": "fuselage_0",
+      "group": "fuselage",
+      "component": "fuselage",
+      "center": [
+        8.0,
+        3.98,
+        -1.98
+      ],
+      "normal": [
+        0.0,
+        -0.0490676743274172,
+        -0.9987954562051725
+      ],
+      "patch_radius_m": 0.18,
+      "ground_candidate_camera": [
+        12,
+        1.4,
+        -4
+      ],
+      "air_candidate_camera": [
+        9,
+        4.0,
+        -5
+      ],
+      "geometric_ground_eligible": false,
+      "geometric_air_eligible": true
+    },
+    {
+      "id": "fuselage_1",
+      "group": "fuselage",
+      "component": "fuselage",
+      "center": [
+        9.0,
+        3.98,
+        -1.98
+      ],
+      "normal": [
+        0.0,
+        -0.0490676743274172,
+        -0.9987954562051725
+      ],
+      "patch_radius_m": 0.18,
+      "ground_candidate_camera": [
+        12,
+        1.4,
+        -4
+      ],
+      "air_candidate_camera": [
+        9,
+        4.0,
+        -5
+      ],
+      "geometric_ground_eligible": true,
+      "geometric_air_eligible": true
+    },
+    {
+      "id": "fuselage_2",
+      "group": "fuselage",
+      "component": "fuselage",
+      "center": [
+        10.0,
+        3.98,
+        -1.98
+      ],
+      "normal": [
+        0.0,
+        0.0490676743274172,
+        -0.9987954562051725
+      ],
+      "patch_radius_m": 0.18,
+      "ground_candidate_camera": [
+        12,
+        1.4,
+        -4
+      ],
+      "air_candidate_camera": [
+        9,
+        4.0,
+        -5
+      ],
+      "geometric_ground_eligible": true,
+      "geometric_air_eligible": true
+    },
+    {
+      "id": "upper_wing_0",
+      "group": "upper_wing",
+      "component": "left_wing",
+      "center": [
+        -0.5,
+        3.89787027494036,
+        -9.993110447750908
+      ],
+      "normal": [
+        -0.0,
+        0.997531461216154,
+        0.07022096470403189
+      ],
+      "patch_radius_m": 0.18,
+      "ground_candidate_camera": [
+        -1.5,
+        1.4,
+        -10
+      ],
+      "air_candidate_camera": [
+        -1.5,
+        7,
+        -10
+      ],
+      "geometric_ground_eligible": false,
+      "geometric_air_eligible": true
+    },
+    {
+      "id": "upper_wing_1",
+      "group": "upper_wing",
+      "component": "left_wing",
+      "center": [
+        -1.5,
+        3.8978702749403604,
+        -9.99311044775091
+      ],
+      "normal": [
+        -0.0,
+        0.997531461216154,
+        0.07022096470403189
+      ],
+      "patch_radius_m": 0.18,
+      "ground_candidate_camera": [
+        -1.5,
+        1.4,
+        -10
+      ],
+      "air_candidate_camera": [
+        -1.5,
+        7,
+        -10
+      ],
+      "geometric_ground_eligible": false,
+      "geometric_air_eligible": true
+    },
+    {
+      "id": "upper_wing_2",
+      "group": "upper_wing",
+      "component": "left_wing",
+      "center": [
+        -2.500000000000001,
+        3.89787027494036,
+        -9.99311044775091
+      ],
+      "normal": [
+        -0.0,
+        0.997531461216154,
+        0.07022096470403189
+      ],
+      "patch_radius_m": 0.18,
+      "ground_candidate_camera": [
+        -1.5,
+        1.4,
+        -10
+      ],
+      "air_candidate_camera": [
+        -1.5,
+        7,
+        -10
+      ],
+      "geometric_ground_eligible": false,
+      "geometric_air_eligible": true
+    }
+  ],
+  "ground_route": [
+    [
+      12.0,
+      0.0,
+      -13.0
+    ],
+    [
+      5.3,
+      0.0,
+      -13.0
+    ],
+    [
+      5.3,
+      0.0,
+      -10.0
+    ],
+    [
+      5.3,
+      0.0,
+      -13.0
+    ],
+    [
+      14.0,
+      0.0,
+      -13.0
+    ],
+    [
+      14.0,
+      0.0,
+      -4.0
+    ],
+    [
+      12.0,
+      0.0,
+      -4.0
+    ]
+  ],
+  "air_route": [
+    [
+      12.0,
+      5.0,
+      -13.0
+    ],
+    [
+      5.3,
+      5.0,
+      -10.0
+    ],
+    [
+      5.3,
+      3.0,
+      -10.0
+    ],
+    [
+      5.3,
+      7.0,
+      -10.0
+    ],
+    [
+      -1.5,
+      7.0,
+      -10.0
+    ],
+    [
+      9.0,
+      7.0,
+      -5.0
+    ],
+    [
+      9.0,
+      4.0,
+      -5.0
+    ]
+  ],
+  "use": "scripted scene acceptance fixture; not a trained policy or final evaluation protocol"
+}

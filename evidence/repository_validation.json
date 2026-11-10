@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "date": "2026-11-10",
+  "environment": "independent repository directory on existing Linux Python3.9 / Habitat-Sim0.3.3 / Torch2.8.0+cu128 runtime",
+  "shell_syntax": "passed for all root and scripts launchers",
+  "generated_collision_triangles_exactly_match_published_assets": true,
+  "relocated_replay_matches_original_trace_exactly": true,
+  "targets_completed": 9,
+  "duration_s": 328.8,
+  "safety_rejections": [
+    0,
+    0
+  ],
+  "AStar_search_calls": 0,
+  "safety_kinematic_mission_audits": "passed",
+  "scope": "repository relocation verification; no new training, multi-seed study, ablation or clean-OS installation test"
+}

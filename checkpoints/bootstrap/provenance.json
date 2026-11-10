@@ -1,0 +1,12 @@
+{
+  "sos_init.pt": {
+    "source_checkpoint_sha256": "c39cf298484ac54943d830c76a5d760ac57d1e525ab583227ae4c54b76cd060e",
+    "sha256": "ccb6e7ef079c361fefed0346001941d0238f1e5ea149c77782c33e60d3b631cf",
+    "purpose": "initialization only; optimizer removed; tensor values unchanged"
+  },
+  "v7_init.pt": {
+    "source_checkpoint_sha256": "018713f4c44a2f996bd4903fa53085392061a3323f9212eff430ee2611660470",
+    "sha256": "b13b532f0e24eae7961637939d3fda081e2887a7ec478a911c4d260bd3c60700",
+    "purpose": "initialization only; optimizer removed; tensor values unchanged"
+  }
+}

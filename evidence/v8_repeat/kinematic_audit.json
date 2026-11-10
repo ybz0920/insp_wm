@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "checks": {
+    "ground_speed": true,
+    "ground_acceleration": true,
+    "ground_integration": true,
+    "air_speed": true,
+    "air_acceleration": true,
+    "air_integration": true,
+    "yaw_rate": true,
+    "forward_nonholonomic": true
+  },
+  "platforms": {
+    "ground": {
+      "max_speed_mps": 0.5999994386736314,
+      "max_vector_acceleration_mps2": 0.5000002289331981,
+      "max_position_integration_error_m": 1.0369323996148084e-06
+    },
+    "air": {
+      "max_speed_mps": 0.8000001026502542,
+      "max_vector_acceleration_mps2": 0.800000132703739,
+      "max_position_integration_error_m": 1.0635974553051238e-06
+    }
+  },
+  "max_yaw_rate_radps": 1.570797353459854,
+  "max_lateral_velocity_mps": 5.3780620845600424e-08,
+  "minimum_forward_velocity_mps": 0.0,
+  "scope": "kinematic simulation consistency; not flight dynamics, actuator or real deployment validation"
+}

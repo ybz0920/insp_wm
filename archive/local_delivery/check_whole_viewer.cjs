@@ -1,0 +1,13 @@
+const {chromium}=require('C:/Users/Eabot/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const {pathToFileURL}=require('url');const path=require('path');const fs=require('fs');
+(async()=>{const root=path.join(__dirname,'whole_aircraft_v1');const browser=await chromium.launch({channel:'msedge',headless:true});
+try{const page=await browser.newPage({viewport:{width:1350,height:1000}});const errors=[];page.on('pageerror',e=>errors.push(String(e)));
+await page.goto(pathToFileURL(path.join(root,'C919_全机九点巡检.html')).href);
+await page.waitForFunction(()=>document.querySelector('video').readyState>=2&&[...document.images].every(i=>i.complete&&i.naturalWidth>0));
+await page.evaluate(()=>{const v=document.querySelector('video');v.currentTime=v.duration*.7});
+await page.waitForFunction(()=>{const v=document.querySelector('video');return !v.seeking&&v.readyState>=2});
+await page.screenshot({path:path.join(root,'viewer_checked.png'),fullPage:true});
+const data=await page.evaluate(()=>{const v=document.querySelector('video');return {videoWidth:v.videoWidth,videoHeight:v.videoHeight,duration:v.duration,targetRows:document.querySelectorAll('tbody tr').length}});
+if(errors.length||data.targetRows!==9||data.videoWidth!==1280)throw Error(JSON.stringify({errors,data}));
+fs.writeFileSync(path.join(root,'viewer_check.json'),JSON.stringify({status:'passed',offlineVideoDecoded:true,seekPassed:true,javascriptErrors:errors,...data},null,2));console.log(data);
+}finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "closed_loop_runs": 2,
+  "seed": 40048,
+  "source_model_and_export_both_complete": true,
+  "local_video_hash_matches": true,
+  "video_all_frames_decoded": true,
+  "original_and_exported_traces_exactly_equal": true,
+  "max_position_delta_m": 0.0,
+  "independent_safety_kinematics_and_mission_audits": "passed for both runs",
+  "exported_weights_sha256": "35067c47a0c2c852d7bd604513a568974ad94eb59d5ef00db04b936bee3a4649",
+  "local_weight_hash_matches": true,
+  "strict_load": "passed in isolated exported folder on the existing remote PyTorch runtime",
+  "scope": "repeatability of one fixed development case; not a statistical success rate or unseen-scene generalization"
+}

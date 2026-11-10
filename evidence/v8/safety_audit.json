@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "ground_continuous_body_clearance_lower_m": 2.057512283325196,
+  "air_continuous_body_clearance_lower_m": 2.0885787353583263,
+  "minimum_peer_centres_m": 7.318120739066823,
+  "method": "exact segment-to-component AABB distance; UGV vertical cylinder radius .55 height 1.4, UAV sphere radius .35; bounds conservative for CAD meshes",
+  "max_ground_speed_mps": 0.5999994386736314,
+  "max_air_speed_mps": 0.8000001026502542,
+  "scope": "executed path safety; completion is reported separately; static CAD and kinematic bodies"
+}

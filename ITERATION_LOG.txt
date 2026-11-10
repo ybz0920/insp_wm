@@ -1,0 +1,163 @@
+2026-11-10 ongoing mainline iteration
+
+User objective: continue improving ONE stable/high-performing baseline; no multi-seed or ablation studies now.
+Fixed development case: seed 40048, nine full-aircraft targets, 2m body clearance, return to start, 900s cap.
+Acceptance: all 9 targets and return, no A* inference/search/recovery, continuous safety audit passed.
+This case is reused for development, not independent generalization evidence. Eight test seeds remain untouched.
+The queued extra tests 40056/40057 were cancelled before execution after user updated the objective.
+
+Architecture: SOS CNN/measurement/GRU warm start, paired depth history + pose/age, Transformer fusion,
+current target and two terminal observation goals, autoregressive bounded joint trajectory decoder.
+24 steps at 0.2s, 4.8s horizon, execute first step. No trajectory library or A* path is a policy input.
+Task ordering, target camera tracking, terminal braking and geometric safety are explicit shared rules.
+
+whole_mainline_v1
+8x5090, 6000 updates, 451.0s; 4,104,445 parameters.
+Data: 111 train episodes (47 full starts + 64 stopped-state recovery), 8 validation, 8 test.
+142456 actual paired observation steps overall; seed40002 excluded by geometry check.
+Recorded-future validation ADE 0.039626818m; fixed closed loop 1/9, stuck in stage1, 900s cap.
+No A* fallback. Safety audit passed. Shows offline ADE is not closed-loop success.
+
+whole_mainline_v2
+Added 298 expert interventions after the actual learned policy executes from TRAIN seeds only.
+32 training parents, no failed parent runs; 27933 added observation steps.
+Goal feedback scaled from /20 to /5 and supplied relative bearing explicitly (feedback_version=2).
+8x5090, 4000 updates, 353.1s; recorded-future validation ADE 0.027985167m.
+Fixed closed loop 1/9, stays in stage0, no safety rejection: incorrect near-goal task behavior persists.
+
+Concrete supervision defect found
+Stage0: 573/594 training windows (96.46%) crossed the task/goal switch within the 4.8s future.
+Input still gave the current goal but most future supervision moved toward the next, unprovided goal.
+Observed v2 rollout drifts toward the next goal rather than the current terminal position.
+Other stages have 11.9%-40.3% crossing windows. See horizon_boundary_audit.json.
+
+whole_mainline_v3 (running when this note was written)
+--hold-task-boundary: clamp future labels at the last stopped state before the task goal changes.
+100 sampled crossing windows verified: terminal pose held, zero velocity, no next goal in inputs.
+Train/validation offline label semantics are now current-goal future with terminal hold.
+Do NOT directly compare its ADE against v1/v2 recorded-future ADE.
+Closed-loop criteria, physical safety and fixed development case are unchanged.
+8x5090, 4000 updates, initialize from v2 best, data_whole_v2.
+After training evaluate whole_neural_validation_v3, same seed40048, no additional seeds.
+
+Remote root: /data/ybz/inspection/sos_air_ground_mainline_20261109
+Runtime: /data/ybz/inspection/air_ground_predictive_20261109/python_runtime.sh
+Local root: research/20261109/sos_air_ground_mainline
+
+whole_mainline_v3 completed / fixed case failed
+4000 updates, 329.13 seconds; best current-goal conditional ADE 0.020086618m.
+Closed loop seed40048: 2/9, stage2, 900s cap; safety rejections [3241,0], no A*.
+Exact continuous body-clearance lower bounds: ground2.144094m, air3.160013m.
+Blocked at ground [14.08794,0,-13.20719], 0.03794m outside the inflated nacelle AABB.
+The second predicted segment crosses the inflated box; no collision was executed.
+Nearby training trajectories exist but have different yaw and obstacle-avoiding directions.
+
+whole_mainline_v4 training
+8x5090,5000 updates; v3 initialization; same data_whole_v2 and conditional labels.
+Goal-motion prior with learned steering/velocity residual, turn-before-translate gate,
+first-four-step heading supervision and stage-balanced sampling; reset motion head.
+No route library/A* inference. Safety and task acceptance unchanged.
+New feedback_version3 tested finite BF16 backward, zero-goal backward, teacher-input isolation.
+Automatic fixed development case40048 evaluation and video queued after training.
+
+whole_mainline_v4 completed / fixed case failed
+5000 updates,613.09s,best conditional ADE0.018180197m.
+Seed40048:2/9 by29.6s but blocked stage2 through900s cap; rejections[4292,0],A*0.
+Actual clearance lower bounds ground2.453522m,air3.092996m.
+Near-goal approach faster, obstacle recovery unresolved; do not claim task success.
+
+whole_mainline_v5 running
+Added local geometry feedback: nearest inflated component face distances from
+current predicted robot position and terminal goal, in metre-scale coordinates.
+Still direct 24x2x3 trajectory output; no route search/library in inference.
+16 TRAIN parent scenes driven by v4 up to250ticks/stage or5 consecutive rejections,
+then bounded braking and expert recovery.46saved segments,4393steps,0failed parents.
+data_whole_v3 train455episodes/segments151956steps; unchanged validation/test.
+8GPUs4000updates,initializev4,no motion reset,feedback_version4,balanced stages.
+Finite BF16/zero-goal backward and teacher-future isolation checks passed.
+
+whole_mainline_v5 completed / genuine closed-loop progress, still incomplete
+4000updates599.22s;best conditional ADE0.016972778m.
+Seed40048 reached5/9 at147.4s; ground passed previous nacelle blockage.
+Ground safety rejections6; UAV then blocked at stage5 crossing vertical tail.
+Continuous clearance lower bounds ground2.053720m,air2.718293m; no A* inference.
+10/10 probed TRAIN nacelle recovery starts fitted correct turn direction and stopped translation,
+with first-three-segment safety. This is training-fit diagnosis, not independent evaluation.
+V5 latency is not an isolated benchmark: end of evaluation overlapped training data collection.
+
+Causal decoder restriction identified
+At failed air position[-13.21781,14.05994,-2.63426], goal[-13.34447,10.43291,4.22212],
+prior velocity approx[-.013,-.374,.707]. Old residual bound+/-0.8 makes ascent>.426
+or retreat Z<-.093 impossible from rest, although nearby teacher labels require these actions.
+No amount of loss tuning can remove that representational bound.
+
+whole_mainline_v6 launched
+Added independent learned air correction branch+/-0.8; final speed cap remains0.8m/s,
+acceleration0.8m/s^2 and all geometric safety rules unchanged.
+New branch zero-initialized, so v5 behavior is preserved at initialization.
+Further stopped-state recoveries collected from16TRAIN parents under v5; held-out sets unchanged.
+8GPUs4000updates,feedback_version5,initializev5,no motion reset,balanced stages.
+Finite BF16/zero-goal backward and teacher-future isolation checks passed.
+
+Air decoder authority audit (training data only)
+154581 same-goal transitions checked;215 are provably impossible under the old
+componentwise desired-velocity bounds, all in stage5 (left-to-right tail crossing).
+This is a necessary reachability bound, not a task completion/generalization metric.
+See air_authority_audit.json and audit_air_authority.py.
+
+whole_mainline_v6 completed / fixed task still5of9
+4000updates611.90s;best conditional ADE0.014373171m.
+Seed40048:5/9,900s cap,rejections[3,3663],A*0.
+Clearance lower bounds ground2.056288m,air2.079190m.
+Unlike v5, UAV crossed above tail but began descending before clearing its right edge:
+last pose[-13.33269,14.41602,2.13994], inflated tail top14.30/right edgeZ2.53.
+Predicted third point is below14.30 while stillinside the tail footprint.
+16/16 probed TRAIN tail recovery initial states had safe first3segments; closed-loop drift remains.
+
+whole_mainline_v7 launched
+Air decoder now includes differentiable separating-face velocity constraints on known inflated CAD.
+A braking-distance bound limits the inward normal component while retaining tangential motion.
+Velocity-box and acceleration-ball intersection uses a feasible segment; final speed<=.8m/s,
+vector acceleration<=.8m/s^2. Infeasible starts use bounded braking and retain the unchanged execution gate.
+No route search, trajectory library or task-specific tail rule is used. Ground decoder unchanged.
+169 TRAIN states checked:169/169 full24step proposed air horizons safe,0infeasible;
+maxspeed.80000013,maxacceleration.80000019(numerical tolerance).
+Finite BF16/zero-goal gradients and teacher-future isolation passed for feedback_version6.
+3000updates,lr1e-4,8GPUs,data_whole_v4,initializev6,balanced stages,automatic fixedseed40048eval.
+
+whole_mainline_v7 completed / fixed task improved to8of9
+3000updates763.95s;best conditional ADE0.014553130m.
+Seed40048 reached8/9 at271.6s; air passed the complete tail crossing and right wing.
+900s cap,ground rejections3111,air0; air projection infeasible counts all0; A*0.
+Continuous clearance lower bounds ground2.057098m,air2.049691m.
+Final ground pose[9.88500,0,10.06042], goal[9.99164,0,7.99757].
+Nearest inflated box maxX9.92/maxZ10.03; predicted second segment cuts the corner.
+Independent diagnostic also found executed ground vector acceleration up to1.4987m/s^2,
+consistent with emergency stop overrides. Geometric safety does not establish kinematic compliance.
+
+whole_mainline_v8 launched
+Added ground separating-face velocity bounds, projected preferred heading,
+forward-only speed interval, yaw-rate cap and vector-acceleration ball coupling.
+At infeasible states retain bounded braking plus unchanged external safety gate.
+During overridden ground braking, body heading is held while translation remains nonzero;
+pivot resumes at rest. This fixes execution/heading consistency, not task acceptance.
+169 TRAIN states: both platforms169/169 full24step horizons safe,0infeasible;
+maxgroundspeed.60000002,maxgroundvectoracceleration.50000030,maxyawrate1.57079697;
+maxairspeed.80000013,maxairvectoracceleration.80000019; finite BF16 backward passed.
+2000updates,lr1e-4,8GPUs,data_whole_v4,feedback_version7,initializev7.
+After training evaluate fixedseed40048 and audit full execution, return, safety and kinematics.
+
+whole_mainline_v8 completed / fixed development task complete and exported repeat verified
+2000 updates in779.473s; selected step1500; conditional validation ADE0.015493497m.
+Original checkpoint and exported inference weights each completed seed40048:9/9 in328.8s.
+Both runs:external safety rejections[0,0],A*search/fallback0,decoder infeasibility0.
+Independent safety,kinematic and mission audits passed for both runs.
+Continuous clearance lower bounds:ground2.057512283m,air2.088578735m.
+Ground winding-0.997280455turns;return errors[0.157754437,0.090391196]m.
+Final speeds[0.051087581,0]m/s;unchanged gates distance<.35m,speed<.08m/s.
+Actual max vector accelerations[.500000229,.800000133]m/s^2 within1e-5 tolerance.
+Export strict-loaded in independent remote directory;local transported weight hash verified.
+Visual-only UGV mast aligned from1.45m to existing1.4m collision height;camera and planning geometry unchanged.
+Preserved historical asset;new ugv_collision_aligned_v2.glb passes mesh-envelope audit.
+Training images not recollected for this visual correction;evaluation uses corrected visual asset.
+Both runs reuse one development case:repeatability evidence,not independent test/generalization.

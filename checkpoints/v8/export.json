@@ -1,0 +1,34 @@
+{
+  "status": "exported",
+  "checkpoint_step": 1500,
+  "task_version": "c919_whole_perimeter_nine_v1",
+  "source_checkpoint_sha256": "d45a3e26cee412e3fdfa665f9f522e656b4948282411afe7095c36a7e49b86cf",
+  "source_code_sha256": {
+    "model.py": "a76ebcb0aa3fde40ec4a673135cdc57a9006be547528482ba6dfb4e33251419c",
+    "model_whole.py": "e953ea306391907ddce65916171d5a9ec677cba14dad6ab915361e64b99af8f6"
+  },
+  "goal_motion_prior": true,
+  "air_geometric_projection": true,
+  "ground_geometric_projection": true,
+  "external_execution_safety_gate_required": true,
+  "weight_sha256": "35067c47a0c2c852d7bd604513a568974ad94eb59d5ef00db04b936bee3a4649",
+  "parameters": 4189696,
+  "output": "trajectory [batch,24,2,3] in metres, Y-up; each .2 seconds",
+  "compute": "all model inference and planning on UGV; UAV sends depth+capture pose/time and executes commands",
+  "input_keys": [
+    "depth",
+    "image_pose",
+    "packet",
+    "state",
+    "task",
+    "goals",
+    "active",
+    "boxes"
+  ],
+  "not_included": [
+    "no trajectory library",
+    "no optimizer",
+    "no expert route input",
+    "no physical flight stack integration"
+  ]
+}

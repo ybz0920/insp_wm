@@ -1,0 +1,10 @@
+"""Shared safety contract for the rule baseline, teacher, and learned planner."""
+GROUND_RADIUS=.55
+GROUND_HEIGHT=1.4
+GROUND_MARGIN=2.0
+AIR_RADIUS=.35
+AIR_MARGIN=2.0
+AIR_ALTITUDE=(2.5,15.)
+INSPECTION_STANDOFF=(4.,5.,6.)
+FOLLOW_OFFSET=(0.,8.5,-3.5)
+PEER_MIN_CENTRE_DISTANCE=2.0

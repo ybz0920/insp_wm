@@ -1,0 +1,2604 @@
+{
+  "version": 1,
+  "provenance": "C919 public-dimension parametric proxy; not manufacturer CAD",
+  "units": "metres",
+  "axes": {
+    "x": "toward nose",
+    "y": "up",
+    "z": "right wing"
+  },
+  "length_m": 38.9,
+  "wingspan_m": 35.8,
+  "height_m": 11.95,
+  "fuselage_width_m": 3.96,
+  "apron_m": [
+    90,
+    80
+  ],
+  "source": {
+    "url": "https://www.comac.cc/fujian/c919acap_cn.pdf",
+    "pdf_pages": [
+      31,
+      33,
+      34
+    ],
+    "dimension_revision": "02-02 DM003 2025-10-17",
+    "accessed": "2026-11-09"
+  },
+  "nominal_geometry": {
+    "nose_gear_from_nose_m": 5.28,
+    "wheelbase_m": 13.47,
+    "main_gear_track_m": 7.62,
+    "main_outer_wheel_width_m": 8.98,
+    "engine_axis_offset_m": 6.13,
+    "engine_front_from_nose_m": 12.08,
+    "horizontal_tail_span_m": 12.6,
+    "engine_bottom_m": 0.65,
+    "belly_bottom_m": 1.45
+  },
+  "approximations": [
+    "cross sections, local contours, wing chord/thickness, pylon and gear geometry",
+    "nominal envelope and selected lower-clearance values, not one certified loading condition",
+    "visual windows/doors/cockpit are approximate markers; no actual defect textures"
+  ],
+  "render_asset": "c919_apron.glb",
+  "collision_asset": "collision.glb",
+  "ugv": {
+    "body_radius_m": 0.55,
+    "body_height_m": 1.4,
+    "camera_height_m": 1.4,
+    "max_speed_mps": 0.6
+  },
+  "uav": {
+    "body_radius_m": 0.35,
+    "planning_margin_m": 0.25,
+    "altitude_m": [
+      1.2,
+      15
+    ],
+    "max_speed_mps": 0.8,
+    "max_acceleration_mps2": 0.8
+  },
+  "camera": {
+    "hfov_deg": 90,
+    "depth_far_m": 150,
+    "network_resolution": [
+      128,
+      128
+    ]
+  },
+  "components": [
+    {
+      "name": "fuselage",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          -19.45,
+          2.0,
+          -1.98
+        ],
+        [
+          19.45,
+          5.96,
+          1.98
+        ]
+      ],
+      "triangles": 1408,
+      "watertight": true
+    },
+    {
+      "name": "belly_fairing",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          -4.8,
+          1.4500000000000002,
+          -1.8
+        ],
+        [
+          4.8,
+          2.95,
+          1.8
+        ]
+      ],
+      "triangles": 1280,
+      "watertight": true
+    },
+    {
+      "name": "left_wing",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          -6.4,
+          2.85,
+          -16.7
+        ],
+        [
+          5.8,
+          4.37,
+          -1.5
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_winglet",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          -7.1,
+          4.25,
+          -17.9
+        ],
+        [
+          -4.9,
+          5.43,
+          -16.65
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_horizontal_tail",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          -18.5,
+          5.1,
+          -6.3
+        ],
+        [
+          -12.0,
+          5.819999999999999,
+          -0.7
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_pylon",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          3.15,
+          2.3,
+          -6.33
+        ],
+        [
+          6.449999999999999,
+          3.8,
+          -5.93
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_nacelle",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          3.37,
+          0.6499999999999999,
+          -7.48
+        ],
+        [
+          7.37,
+          3.35,
+          -4.779999999999999
+        ]
+      ],
+      "triangles": 512,
+      "watertight": true
+    },
+    {
+      "name": "left_fan",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          6.7,
+          0.95,
+          -7.18
+        ],
+        [
+          6.8,
+          3.05,
+          -5.08
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_0",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.955,
+          -6.93
+        ],
+        [
+          6.84,
+          2.045,
+          -6.43
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_1",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          2.23,
+          -6.856313972081441
+        ],
+        [
+          6.84,
+          2.32,
+          -6.356313972081441
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_2",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          2.4313139720814414,
+          -6.655
+        ],
+        [
+          6.84,
+          2.5213139720814413,
+          -6.155
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_3",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          2.505,
+          -6.38
+        ],
+        [
+          6.84,
+          2.5949999999999998,
+          -5.88
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_4",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          2.4313139720814414,
+          -6.105
+        ],
+        [
+          6.84,
+          2.5213139720814413,
+          -5.605
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_5",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          2.23,
+          -5.903686027918559
+        ],
+        [
+          6.84,
+          2.32,
+          -5.403686027918559
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_6",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.955,
+          -5.83
+        ],
+        [
+          6.84,
+          2.045,
+          -5.33
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_7",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.6800000000000002,
+          -5.903686027918559
+        ],
+        [
+          6.84,
+          1.77,
+          -5.403686027918559
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_8",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.478686027918559,
+          -6.1049999999999995
+        ],
+        [
+          6.84,
+          1.5686860279185588,
+          -5.6049999999999995
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_9",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.405,
+          -6.38
+        ],
+        [
+          6.84,
+          1.4949999999999999,
+          -5.88
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_10",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.4786860279185587,
+          -6.655
+        ],
+        [
+          6.84,
+          1.5686860279185586,
+          -6.155
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_blade_11",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.6799999999999997,
+          -6.856313972081441
+        ],
+        [
+          6.84,
+          1.7699999999999996,
+          -6.356313972081441
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_main_strut",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          0.58,
+          0.5499999999999998,
+          -3.93
+        ],
+        [
+          0.82,
+          2.75,
+          -3.69
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "left_axle",
+      "collision": true,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          0.6,
+          0.4799999999999999,
+          -4.385
+        ],
+        [
+          0.7999999999999999,
+          0.68,
+          -3.2350000000000003
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "left_wheel_-0.43",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          0.12,
+          0.0,
+          -3.63
+        ],
+        [
+          1.2799999999999998,
+          1.16,
+          -3.13
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "left_wheel_0.43",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          0.12,
+          0.0,
+          -4.49
+        ],
+        [
+          1.2799999999999998,
+          1.16,
+          -3.99
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "left_window_0",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -10.125,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -9.875,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_1",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -9.475,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -9.225,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_2",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -8.825,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -8.575,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_3",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -8.174999999999999,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -7.924999999999999,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_4",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -7.524999999999999,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -7.274999999999999,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_5",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -6.874999999999998,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -6.624999999999998,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_6",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -6.224999999999998,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -5.974999999999998,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_7",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -5.5749999999999975,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -5.3249999999999975,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_8",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -4.924999999999997,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -4.674999999999997,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_9",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -4.274999999999997,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -4.024999999999997,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_10",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -3.6249999999999964,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -3.3749999999999964,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_11",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -2.974999999999996,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -2.724999999999996,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_12",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -2.3249999999999957,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -2.0749999999999957,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_13",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -1.6749999999999954,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -1.4249999999999954,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_14",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -1.024999999999995,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -0.774999999999995,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_15",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -0.37499999999999467,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          -0.12499999999999467,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_16",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          0.2750000000000057,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          0.5250000000000057,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_17",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          0.925000000000006,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          1.175000000000006,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_18",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          1.5750000000000064,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          1.8250000000000064,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_19",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          2.2250000000000068,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          2.4750000000000068,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_20",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          2.875000000000007,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          3.125000000000007,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_21",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          3.5250000000000075,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          3.7750000000000075,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_22",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          4.175000000000008,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          4.425000000000008,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_23",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          4.825000000000008,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          5.075000000000008,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_24",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          5.4750000000000085,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          5.7250000000000085,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_25",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.125000000000007,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          6.375000000000007,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_26",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.775000000000009,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          7.025000000000009,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_27",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          7.425000000000011,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          7.675000000000011,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_28",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          8.07500000000001,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          8.32500000000001,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_29",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          8.725000000000009,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          8.975000000000009,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_30",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          9.37500000000001,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          9.62500000000001,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_31",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          10.025000000000013,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          10.275000000000013,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_32",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          10.675000000000011,
+          4.5,
+          -1.8927673605663977
+        ],
+        [
+          10.925000000000011,
+          4.76,
+          -1.8677673605663978
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_33",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          11.32500000000001,
+          4.5,
+          -1.872110837446623
+        ],
+        [
+          11.57500000000001,
+          4.76,
+          -1.8471108374466232
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_34",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          11.975000000000012,
+          4.5,
+          -1.8422285817151713
+        ],
+        [
+          12.225000000000012,
+          4.76,
+          -1.8172285817151714
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_window_35",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          12.625000000000014,
+          4.5,
+          -1.8122906845339324
+        ],
+        [
+          12.875000000000014,
+          4.76,
+          -1.7872906845339325
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_door_0",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          14.025,
+          3.2,
+          -1.805
+        ],
+        [
+          14.775,
+          4.7,
+          -1.7750000000000001
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "left_door_1",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -12.575,
+          3.2,
+          -1.753
+        ],
+        [
+          -11.825,
+          4.7,
+          -1.723
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_wing",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          -6.4,
+          2.85,
+          1.5
+        ],
+        [
+          5.8,
+          4.37,
+          16.7
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_winglet",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          -7.1,
+          4.25,
+          16.65
+        ],
+        [
+          -4.9,
+          5.43,
+          17.9
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_horizontal_tail",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          -18.5,
+          5.1,
+          0.7
+        ],
+        [
+          -12.0,
+          5.819999999999999,
+          6.3
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_pylon",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          3.15,
+          2.3,
+          5.93
+        ],
+        [
+          6.449999999999999,
+          3.8,
+          6.33
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_nacelle",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          3.37,
+          0.6499999999999999,
+          4.779999999999999
+        ],
+        [
+          7.37,
+          3.35,
+          7.48
+        ]
+      ],
+      "triangles": 512,
+      "watertight": true
+    },
+    {
+      "name": "right_fan",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          6.7,
+          0.95,
+          5.08
+        ],
+        [
+          6.8,
+          3.05,
+          7.18
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_0",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.955,
+          5.33
+        ],
+        [
+          6.84,
+          2.045,
+          5.83
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_1",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          2.23,
+          5.403686027918559
+        ],
+        [
+          6.84,
+          2.32,
+          5.903686027918559
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_2",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          2.4313139720814414,
+          5.6049999999999995
+        ],
+        [
+          6.84,
+          2.5213139720814413,
+          6.1049999999999995
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_3",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          2.505,
+          5.88
+        ],
+        [
+          6.84,
+          2.5949999999999998,
+          6.38
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_4",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          2.4313139720814414,
+          6.154999999999999
+        ],
+        [
+          6.84,
+          2.5213139720814413,
+          6.654999999999999
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_5",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          2.23,
+          6.356313972081441
+        ],
+        [
+          6.84,
+          2.32,
+          6.856313972081441
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_6",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.955,
+          6.43
+        ],
+        [
+          6.84,
+          2.045,
+          6.93
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_7",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.6800000000000002,
+          6.356313972081441
+        ],
+        [
+          6.84,
+          1.77,
+          6.856313972081441
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_8",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.478686027918559,
+          6.155
+        ],
+        [
+          6.84,
+          1.5686860279185588,
+          6.655
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_9",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.405,
+          5.88
+        ],
+        [
+          6.84,
+          1.4949999999999999,
+          6.38
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_10",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.4786860279185587,
+          5.6049999999999995
+        ],
+        [
+          6.84,
+          1.5686860279185586,
+          6.1049999999999995
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_blade_11",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.800000000000001,
+          1.6799999999999997,
+          5.403686027918559
+        ],
+        [
+          6.84,
+          1.7699999999999996,
+          5.903686027918559
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_main_strut",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          0.58,
+          0.5499999999999998,
+          3.69
+        ],
+        [
+          0.82,
+          2.75,
+          3.93
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "right_axle",
+      "collision": true,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          0.6,
+          0.4799999999999999,
+          3.2350000000000003
+        ],
+        [
+          0.7999999999999999,
+          0.68,
+          4.385
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "right_wheel_-0.43",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          0.12,
+          0.0,
+          3.99
+        ],
+        [
+          1.2799999999999998,
+          1.16,
+          4.49
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "right_wheel_0.43",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          0.12,
+          0.0,
+          3.13
+        ],
+        [
+          1.2799999999999998,
+          1.16,
+          3.63
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "right_window_0",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -10.125,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -9.875,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_1",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -9.475,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -9.225,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_2",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -8.825,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -8.575,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_3",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -8.174999999999999,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -7.924999999999999,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_4",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -7.524999999999999,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -7.274999999999999,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_5",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -6.874999999999998,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -6.624999999999998,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_6",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -6.224999999999998,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -5.974999999999998,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_7",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -5.5749999999999975,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -5.3249999999999975,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_8",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -4.924999999999997,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -4.674999999999997,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_9",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -4.274999999999997,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -4.024999999999997,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_10",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -3.6249999999999964,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -3.3749999999999964,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_11",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -2.974999999999996,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -2.724999999999996,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_12",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -2.3249999999999957,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -2.0749999999999957,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_13",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -1.6749999999999954,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -1.4249999999999954,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_14",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -1.024999999999995,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -0.774999999999995,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_15",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -0.37499999999999467,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          -0.12499999999999467,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_16",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          0.2750000000000057,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          0.5250000000000057,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_17",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          0.925000000000006,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          1.175000000000006,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_18",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          1.5750000000000064,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          1.8250000000000064,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_19",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          2.2250000000000068,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          2.4750000000000068,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_20",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          2.875000000000007,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          3.125000000000007,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_21",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          3.5250000000000075,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          3.7750000000000075,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_22",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          4.175000000000008,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          4.425000000000008,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_23",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          4.825000000000008,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          5.075000000000008,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_24",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          5.4750000000000085,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          5.7250000000000085,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_25",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.125000000000007,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          6.375000000000007,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_26",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          6.775000000000009,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          7.025000000000009,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_27",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          7.425000000000011,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          7.675000000000011,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_28",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          8.07500000000001,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          8.32500000000001,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_29",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          8.725000000000009,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          8.975000000000009,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_30",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          9.37500000000001,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          9.62500000000001,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_31",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          10.025000000000013,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          10.275000000000013,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_32",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          10.675000000000011,
+          4.5,
+          1.8677673605663978
+        ],
+        [
+          10.925000000000011,
+          4.76,
+          1.8927673605663977
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_33",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          11.32500000000001,
+          4.5,
+          1.8471108374466232
+        ],
+        [
+          11.57500000000001,
+          4.76,
+          1.872110837446623
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_34",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          11.975000000000012,
+          4.5,
+          1.8172285817151714
+        ],
+        [
+          12.225000000000012,
+          4.76,
+          1.8422285817151713
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_window_35",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          12.625000000000014,
+          4.5,
+          1.7872906845339325
+        ],
+        [
+          12.875000000000014,
+          4.76,
+          1.8122906845339324
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_door_0",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          14.025,
+          3.2,
+          1.7750000000000001
+        ],
+        [
+          14.775,
+          4.7,
+          1.805
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "right_door_1",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -12.575,
+          3.2,
+          1.723
+        ],
+        [
+          -11.825,
+          4.7,
+          1.753
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "vertical_tail",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          -18.8,
+          5.35,
+          -0.18
+        ],
+        [
+          -11.7,
+          11.95,
+          0.18
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "nose_strut",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          14.08,
+          0.35,
+          -0.09
+        ],
+        [
+          14.26,
+          2.15,
+          0.09
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "nose_wheel_-0.23",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          13.81,
+          0.0,
+          0.10499999999999998
+        ],
+        [
+          14.53,
+          0.72,
+          0.35500000000000004
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "nose_wheel_0.23",
+      "collision": true,
+      "inspectable": true,
+      "bounds_m": [
+        [
+          13.81,
+          0.0,
+          -0.35500000000000004
+        ],
+        [
+          14.53,
+          0.72,
+          -0.10499999999999998
+        ]
+      ],
+      "triangles": 128,
+      "watertight": true
+    },
+    {
+      "name": "cockpit_-1",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          16.45,
+          4.5649999999999995,
+          0.43000000000000005
+        ],
+        [
+          17.55,
+          4.635,
+          1.13
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "cockpit_1",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          16.45,
+          4.5649999999999995,
+          -1.13
+        ],
+        [
+          17.55,
+          4.635,
+          -0.43000000000000005
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "apron",
+      "collision": true,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -45.0,
+          -0.3,
+          -40.0
+        ],
+        [
+          45.0,
+          0.0,
+          40.0
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "service_cart",
+      "collision": true,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          8.5,
+          0.0,
+          -10.7
+        ],
+        [
+          11.5,
+          1.6,
+          -9.3
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "apron_line_-30",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          -30.06,
+          0.0,
+          -32.5
+        ],
+        [
+          -29.94,
+          0.012,
+          32.5
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "apron_line_30",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          29.94,
+          0.0,
+          -32.5
+        ],
+        [
+          30.06,
+          0.012,
+          32.5
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    },
+    {
+      "name": "stand_centerline",
+      "collision": false,
+      "inspectable": false,
+      "bounds_m": [
+        [
+          20.0,
+          0.0,
+          -0.06
+        ],
+        [
+          32.0,
+          0.016,
+          0.06
+        ]
+      ],
+      "triangles": 12,
+      "watertight": true
+    }
+  ],
+  "limits": [
+    "kinematic planning, no rotor dynamics or aerodynamic ground effect",
+    "ideal camera/pose; no validated defect, glare or blur model",
+    "static parked aircraft; service cart is static in this scene version"
+  ]
+}

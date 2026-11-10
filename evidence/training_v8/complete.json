@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "steps": 2000,
+  "epochs_started": 11,
+  "world_size": 8,
+  "elapsed_s": 779.4732508659363,
+  "best_validation_ADE_m": 0.015493497252464294,
+  "checkpoint_sha256": "d45a3e26cee412e3fdfa665f9f522e656b4948282411afe7095c36a7e49b86cf",
+  "task_version": "c919_whole_perimeter_nine_v1"
+}

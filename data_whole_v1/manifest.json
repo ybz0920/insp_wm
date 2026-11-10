@@ -1,0 +1,1296 @@
+{
+  "task_version": "c919_whole_perimeter_nine_v1",
+  "safety_contract": {
+    "ground_margin": 2.0,
+    "air_margin": 2.0
+  },
+  "attempted_episodes": 128,
+  "excluded_collection_failures": [
+    {
+      "seed": 40002,
+      "error": "Traceback (most recent call last):\n  File \"/data/ybz/inspection/sos_air_ground_mainline_20261109/collect_whole.py\", line 18, in main\n    rows.append(env.observe());env.advance_stage()\n  File \"/data/ybz/inspection/sos_air_ground_mainline_20261109/whole_env.py\", line 106, in advance_stage\n    if all(np.linalg.norm(p.velocity)<1e-7 for p in self.actors):self.stage+=1;self.assign()\n  File \"/data/ybz/inspection/sos_air_ground_mainline_20261109/whole_env.py\", line 59, in assign\n    path=self.planners[j].search(actor.position,self.goals[self.stage][j])\n  File \"/data/ybz/inspection/sos_air_ground_mainline_20261109/rule_planner.py\", line 91, in search\n    assert all(check(a,b) or (self.platform=='ground' and check(a,b,sampling_step=.02))\nAssertionError: ('box/mesh disagreement', 'ground', array([[ 15.99343366,   0.        ,  -5.66649547],\n       [ 14.        ,   0.        , -13.5       ],\n       [  9.28911067,   0.        , -13.25324347]]))\n"
+    }
+  ],
+  "split_unit": "whole episode and seed; all held-out episodes start from beginning",
+  "splits": {
+    "train": [
+      {
+        "seed": 40000,
+        "file": "episode_40000.npz",
+        "steps": 1419,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "e33667e744e1c433c2461e3023d7da48d5f6ab53af406adbfbab73decbdb1b37",
+        "wall_s": 7.571158409118652
+      },
+      {
+        "seed": 40001,
+        "file": "episode_40001.npz",
+        "steps": 1431,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "44f50f57091121267a0828ad72bbef4912d1bbeedb84b79c915e5a4fc5dd0630",
+        "wall_s": 7.641384124755859
+      },
+      {
+        "seed": 40003,
+        "file": "episode_40003.npz",
+        "steps": 1416,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "684626bd423cb84fe82a7ed53922764f11e7ab6c0b2d3fa88bb7e8847616b112",
+        "wall_s": 7.592620849609375
+      },
+      {
+        "seed": 40004,
+        "file": "episode_40004.npz",
+        "steps": 1434,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "2c264284d46e5e9a6639d4f9c11c2b07071d2e5a0f381e71932d0b8a2246d309",
+        "wall_s": 7.690443754196167
+      },
+      {
+        "seed": 40005,
+        "file": "episode_40005.npz",
+        "steps": 1423,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "e40253af1f01ec5dc5bf59b25c4733d3dacd5b5919d98500d00d7ee15e571e0d",
+        "wall_s": 7.6428542137146
+      },
+      {
+        "seed": 40006,
+        "file": "episode_40006.npz",
+        "steps": 1433,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "2ec7bfae8a0664610fbef8887d03fb3bf5bba22a9af17d6bfad87322d03932ee",
+        "wall_s": 7.708020210266113
+      },
+      {
+        "seed": 40007,
+        "file": "episode_40007.npz",
+        "steps": 1431,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "a940729e5581d9c09b90e4af1bfc0d2dd1162b1f623c7f7016aec5a5e400feea",
+        "wall_s": 7.5250773429870605
+      },
+      {
+        "seed": 40008,
+        "file": "episode_40008.npz",
+        "steps": 1427,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "72ccad859796a1536ac76e683336c624becf5fb073610fc7160886ab0c90ba21",
+        "wall_s": 7.338315010070801
+      },
+      {
+        "seed": 40009,
+        "file": "episode_40009.npz",
+        "steps": 1434,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "e29a316f3a0a672ea8ac4be0e7ec92de526eb6d9f59457203c0d5fce2f093342",
+        "wall_s": 7.541781425476074
+      },
+      {
+        "seed": 40010,
+        "file": "episode_40010.npz",
+        "steps": 1441,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "c73d84e2b767c5bfbcd89454365be5fddf0a8d3f3ff0d09b9c95f5c0419dda7a",
+        "wall_s": 7.718896150588989
+      },
+      {
+        "seed": 40011,
+        "file": "episode_40011.npz",
+        "steps": 1433,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "b0c6ac6ea0a7a7cc8760a2a4ed1334f9f1df26baf17131421f3d636d8a1dcf59",
+        "wall_s": 7.291700839996338
+      },
+      {
+        "seed": 40012,
+        "file": "episode_40012.npz",
+        "steps": 1422,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "c7657d7d050cb947e349fadd7cef1f4d124eed344492ba18d17e35e29587a0c7",
+        "wall_s": 7.307764291763306
+      },
+      {
+        "seed": 40013,
+        "file": "episode_40013.npz",
+        "steps": 1414,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "c884f130c49bb36f0cb7b9152d8f2f00be632827900c42472b3ed68abaafad0e",
+        "wall_s": 7.410179615020752
+      },
+      {
+        "seed": 40014,
+        "file": "episode_40014.npz",
+        "steps": 1447,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "f9314421eeec65caf8ffbe67fa04af64860daa12f7784642289830575b39c65d",
+        "wall_s": 7.4824817180633545
+      },
+      {
+        "seed": 40015,
+        "file": "episode_40015.npz",
+        "steps": 1426,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "3048c5d0fd1d06a025d67937122422eee5457fd671897afa657c61791928b534",
+        "wall_s": 7.396986484527588
+      },
+      {
+        "seed": 40016,
+        "file": "episode_40016.npz",
+        "steps": 1427,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "1b0a4dc180df1ef1e2460ea8a448f395f3a7bcc569a1dac6d36e1eaa95033a56",
+        "wall_s": 7.118675947189331
+      },
+      {
+        "seed": 40017,
+        "file": "episode_40017.npz",
+        "steps": 1412,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "ebdad0427ebadc1922b2e2c2103b1cdca6c8434b21265f73ed00fdc02e6c6c0f",
+        "wall_s": 7.183876037597656
+      },
+      {
+        "seed": 40018,
+        "file": "episode_40018.npz",
+        "steps": 1426,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "4ca924a7dae62fd019603df986485ca018c0c2201983ee566aaa0b71df10a1d2",
+        "wall_s": 7.225434303283691
+      },
+      {
+        "seed": 40019,
+        "file": "episode_40019.npz",
+        "steps": 1431,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "04e70c6820f20ae75ec7a0dd5ad193be81303deae84d0135d293d1da382ef3b7",
+        "wall_s": 7.152978420257568
+      },
+      {
+        "seed": 40020,
+        "file": "episode_40020.npz",
+        "steps": 1435,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "22528cb8163ee7c3d1d05e048de623c8e217ca7680abff0d2b2a054203ed37c5",
+        "wall_s": 7.270727634429932
+      },
+      {
+        "seed": 40021,
+        "file": "episode_40021.npz",
+        "steps": 1415,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "e8808328b507fcc88d35ccf4e9a6107e1aa27702c7ad6b521c336414daa910bb",
+        "wall_s": 7.082167387008667
+      },
+      {
+        "seed": 40022,
+        "file": "episode_40022.npz",
+        "steps": 1450,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "d758c57a151308b8bc73e5afbea5f92a170609d07e0f04f88fb84bce0258fe5e",
+        "wall_s": 7.273767948150635
+      },
+      {
+        "seed": 40023,
+        "file": "episode_40023.npz",
+        "steps": 1420,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "7bc240b4c818b461e6378ad8ab68ca636c1fedaec11394609918907df6b9cbcb",
+        "wall_s": 7.194645881652832
+      },
+      {
+        "seed": 40024,
+        "file": "episode_40024.npz",
+        "steps": 1426,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "9c8226a3ddf4b6af3559afa8ed65a23a0f08bf24531280a6b1dcb0ee116b4354",
+        "wall_s": 7.153059244155884
+      },
+      {
+        "seed": 40025,
+        "file": "episode_40025.npz",
+        "steps": 1434,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "da00458974b92506e8ad2c7f0948c0a3f88d8ca7f2da6703eda321eaaab69254",
+        "wall_s": 7.23802375793457
+      },
+      {
+        "seed": 40026,
+        "file": "episode_40026.npz",
+        "steps": 1403,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "876fcc4c3c652f6b6d3d70cba0ec74c116b86b63dc79083eb72a56c530b11e3d",
+        "wall_s": 7.052790880203247
+      },
+      {
+        "seed": 40027,
+        "file": "episode_40027.npz",
+        "steps": 1422,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "fc5111b803217a2b4f41551aa1d781a333a1928326fd0a66c346aef16e9a0e8a",
+        "wall_s": 7.095182657241821
+      },
+      {
+        "seed": 40028,
+        "file": "episode_40028.npz",
+        "steps": 1417,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "3a2ea624a55e33ed4af20056d32c2f643131949e55c617f9b623dad870ffe5bf",
+        "wall_s": 7.153289556503296
+      },
+      {
+        "seed": 40029,
+        "file": "episode_40029.npz",
+        "steps": 1436,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "2f998e7983c0b23645ca6ae82cfd0a4e74be71f544c7b697f8ab4d62a4b03936",
+        "wall_s": 7.169023752212524
+      },
+      {
+        "seed": 40030,
+        "file": "episode_40030.npz",
+        "steps": 1427,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "c489f2273b7dd87c780f0f906276e9db2113ed5793c202a89538f4feb3ad69fd",
+        "wall_s": 7.185585260391235
+      },
+      {
+        "seed": 40031,
+        "file": "episode_40031.npz",
+        "steps": 1417,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "683dfd345f084609c8dac6c91d5e19bf380c38223a3c3323a3201f03254ccdc3",
+        "wall_s": 7.184890270233154
+      },
+      {
+        "seed": 40032,
+        "file": "episode_40032.npz",
+        "steps": 1415,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "5cb2862da3d228f849eddb6dea84153c047864c03479fa1bad0ce5ced1d3d6c5",
+        "wall_s": 7.688469171524048
+      },
+      {
+        "seed": 40033,
+        "file": "episode_40033.npz",
+        "steps": 1437,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "6f7553eab95716444d87d3a7503c7d6fa58338f1a0e3bcb48aa6b7366761a29e",
+        "wall_s": 7.205652475357056
+      },
+      {
+        "seed": 40034,
+        "file": "episode_40034.npz",
+        "steps": 1435,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "47833613e9e40328a6f68de5ac52bf016d46a1ec449237ebed4dca9b47113470",
+        "wall_s": 7.768935680389404
+      },
+      {
+        "seed": 40035,
+        "file": "episode_40035.npz",
+        "steps": 1426,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "0988e8506a5a96ad963116346ff62b62d6cf389c96ff7fff087ba6514cfc44bc",
+        "wall_s": 7.814739465713501
+      },
+      {
+        "seed": 40036,
+        "file": "episode_40036.npz",
+        "steps": 1427,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "7dd5cabe4ec069cee3c22fa8f41fac7f6b8e47ef15f96705bc8ff64a81ab5315",
+        "wall_s": 7.183892726898193
+      },
+      {
+        "seed": 40037,
+        "file": "episode_40037.npz",
+        "steps": 1422,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "085959caf68f0d257bf622b57de54eb18b4a26ca0ed6a420d3be566fc3cc145d",
+        "wall_s": 7.124685287475586
+      },
+      {
+        "seed": 40038,
+        "file": "episode_40038.npz",
+        "steps": 1428,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "fb3ffe6409f45cba59933770b3eec4bcb510f7913410cc3f4c20dba3b6d906ca",
+        "wall_s": 7.699849367141724
+      },
+      {
+        "seed": 40039,
+        "file": "episode_40039.npz",
+        "steps": 1412,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "cbeeb12e7e9e5d095344209c56793e672f60fe91b29cc367ff90a2f2ced7695d",
+        "wall_s": 7.056421279907227
+      },
+      {
+        "seed": 40040,
+        "file": "episode_40040.npz",
+        "steps": 1417,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "7f846c955b7af67908b12972924fd14b49f20c11894b7a71221588c84cbe0b19",
+        "wall_s": 7.215324640274048
+      },
+      {
+        "seed": 40041,
+        "file": "episode_40041.npz",
+        "steps": 1409,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "fd8d5d82e99eb3059c4c320386185ef4664da1e1634101a859b237af171d0f69",
+        "wall_s": 7.220153093338013
+      },
+      {
+        "seed": 40042,
+        "file": "episode_40042.npz",
+        "steps": 1416,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "e5077262fbcb7b989267939e99711adbb96669a6a619b4b21ad21731d9029836",
+        "wall_s": 7.178511142730713
+      },
+      {
+        "seed": 40043,
+        "file": "episode_40043.npz",
+        "steps": 1440,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "b004aabbae948c35a0d597a3dd1ad46ff98078fd4502a382dfd733eb55648f03",
+        "wall_s": 7.32875919342041
+      },
+      {
+        "seed": 40044,
+        "file": "episode_40044.npz",
+        "steps": 1440,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "37fd129a188e5e750116791ede649dc6ea8f5b7c87f175ffbb8b038bfb81fb27",
+        "wall_s": 7.282896995544434
+      },
+      {
+        "seed": 40045,
+        "file": "episode_40045.npz",
+        "steps": 1412,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "00b0f52f34d56cc8dea181c4c1eeb27041e6d9bc330dd6430cc160eb4552a3b8",
+        "wall_s": 7.040700435638428
+      },
+      {
+        "seed": 40046,
+        "file": "episode_40046.npz",
+        "steps": 1414,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "13f42ef8ffa48ecbd8d4b9e9d85b706a916673862570c86cdf6ac54a23f03926",
+        "wall_s": 7.098742246627808
+      },
+      {
+        "seed": 40047,
+        "file": "episode_40047.npz",
+        "steps": 1426,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "4a19c41af997e82b02a5923a5a9d91f58c58b34a07b4a193e26fff728f060593",
+        "wall_s": 7.149210691452026
+      },
+      {
+        "seed": 40064,
+        "file": "episode_40064.npz",
+        "steps": 163,
+        "success": true,
+        "initial_stage": 9,
+        "recovery": true,
+        "sha256": "4db2053d4d85b047810e3eb3b25625476c050077db4350f1dac98417d1f327a7",
+        "wall_s": 0.9147651195526123
+      },
+      {
+        "seed": 40065,
+        "file": "episode_40065.npz",
+        "steps": 160,
+        "success": true,
+        "initial_stage": 9,
+        "recovery": true,
+        "sha256": "8dcc210151f19f96c08335f38fa5cc9fc42b8a2958a92e016cc2c48348c83faf",
+        "wall_s": 0.9123566150665283
+      },
+      {
+        "seed": 40066,
+        "file": "episode_40066.npz",
+        "steps": 1288,
+        "success": true,
+        "initial_stage": 2,
+        "recovery": true,
+        "sha256": "c37f9e82d93c12897a295962beba1d43fbe622c966d7e47608f92bf9d522a17d",
+        "wall_s": 6.326067209243774
+      },
+      {
+        "seed": 40067,
+        "file": "episode_40067.npz",
+        "steps": 777,
+        "success": true,
+        "initial_stage": 5,
+        "recovery": true,
+        "sha256": "4c2e138dc7a40424046f33639463cdbd0c87f43f05d718385fc46aa0ff6a8a4c",
+        "wall_s": 4.17250919342041
+      },
+      {
+        "seed": 40068,
+        "file": "episode_40068.npz",
+        "steps": 783,
+        "success": true,
+        "initial_stage": 5,
+        "recovery": true,
+        "sha256": "cb8378010805c4869ee2b44770811e2425a4d0571bcd37946beaeb241479cbdb",
+        "wall_s": 4.205775737762451
+      },
+      {
+        "seed": 40069,
+        "file": "episode_40069.npz",
+        "steps": 766,
+        "success": true,
+        "initial_stage": 5,
+        "recovery": true,
+        "sha256": "6b14521afd15668c5fa2b3280789e10f8a313e9b0f12b118286fd2294e8c59ec",
+        "wall_s": 4.274648666381836
+      },
+      {
+        "seed": 40070,
+        "file": "episode_40070.npz",
+        "steps": 774,
+        "success": true,
+        "initial_stage": 5,
+        "recovery": true,
+        "sha256": "0026a6cc0d64134306f823d5b751c28c30b979241a264ca7047976c6eaf9f075",
+        "wall_s": 4.196514844894409
+      },
+      {
+        "seed": 40071,
+        "file": "episode_40071.npz",
+        "steps": 426,
+        "success": true,
+        "initial_stage": 7,
+        "recovery": true,
+        "sha256": "f34564181b60ae6accf3bba3262934334f46c2e464b1da6a16482c5340843623",
+        "wall_s": 2.219005584716797
+      },
+      {
+        "seed": 40072,
+        "file": "episode_40072.npz",
+        "steps": 965,
+        "success": true,
+        "initial_stage": 4,
+        "recovery": true,
+        "sha256": "737d4e670585041c0d4a0e87c56738a011d466481a818d4f17d124f210362514",
+        "wall_s": 4.89501166343689
+      },
+      {
+        "seed": 40073,
+        "file": "episode_40073.npz",
+        "steps": 165,
+        "success": true,
+        "initial_stage": 9,
+        "recovery": true,
+        "sha256": "d586c0335ab10e7d37c81db070a01ab913cf939226535c8213eb3d4eda3312c6",
+        "wall_s": 1.2292721271514893
+      },
+      {
+        "seed": 40074,
+        "file": "episode_40074.npz",
+        "steps": 961,
+        "success": true,
+        "initial_stage": 4,
+        "recovery": true,
+        "sha256": "62cd716ed52d6f03dac650c6412aab95467cc830cf7146d54b26f8c723e005cc",
+        "wall_s": 4.937821626663208
+      },
+      {
+        "seed": 40075,
+        "file": "episode_40075.npz",
+        "steps": 1430,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": true,
+        "sha256": "8c92518565934f7db98c0aa2c6dd2774e92abc1f74887052db223bc41aa9635a",
+        "wall_s": 7.151601791381836
+      },
+      {
+        "seed": 40076,
+        "file": "episode_40076.npz",
+        "steps": 167,
+        "success": true,
+        "initial_stage": 9,
+        "recovery": true,
+        "sha256": "5d9300893a25eafc3411eaff7533769b80e7adf501711dd938a40de5f1c28d6f",
+        "wall_s": 1.4641575813293457
+      },
+      {
+        "seed": 40077,
+        "file": "episode_40077.npz",
+        "steps": 165,
+        "success": true,
+        "initial_stage": 9,
+        "recovery": true,
+        "sha256": "d7faa07fbb2bfa60ae0239e5ba200148c0e0e47253de5fd64c9d5b3209b2bf43",
+        "wall_s": 1.2301878929138184
+      },
+      {
+        "seed": 40078,
+        "file": "episode_40078.npz",
+        "steps": 596,
+        "success": true,
+        "initial_stage": 6,
+        "recovery": true,
+        "sha256": "864cb75d5a3cdf089772c3b9d6a71d5d9e17e3f7e6dafab2b7c38653864c647a",
+        "wall_s": 2.9573800563812256
+      },
+      {
+        "seed": 40079,
+        "file": "episode_40079.npz",
+        "steps": 1394,
+        "success": true,
+        "initial_stage": 1,
+        "recovery": true,
+        "sha256": "a3d6dd50fa8eabcb17d9b1dd87723ecb04c1ea6d62b0a0a1709a98a68dfe1669",
+        "wall_s": 6.946084499359131
+      },
+      {
+        "seed": 40080,
+        "file": "episode_40080.npz",
+        "steps": 1296,
+        "success": true,
+        "initial_stage": 2,
+        "recovery": true,
+        "sha256": "204f3a31d34c6b6ecdaec0edc1a5aa89fdeeb272a4957ef44634317aa6038a29",
+        "wall_s": 6.444928884506226
+      },
+      {
+        "seed": 40081,
+        "file": "episode_40081.npz",
+        "steps": 436,
+        "success": true,
+        "initial_stage": 7,
+        "recovery": true,
+        "sha256": "2365ca228365b61168d7e4a6bc772283b6b55d9a0a203314ee534331c6625ec0",
+        "wall_s": 2.2872748374938965
+      },
+      {
+        "seed": 40082,
+        "file": "episode_40082.npz",
+        "steps": 1405,
+        "success": true,
+        "initial_stage": 1,
+        "recovery": true,
+        "sha256": "add44dfaf33eac5850b6ba831230dc41d0d48f87deb321fb7ec0394a4646fec8",
+        "wall_s": 7.008031368255615
+      },
+      {
+        "seed": 40083,
+        "file": "episode_40083.npz",
+        "steps": 1159,
+        "success": true,
+        "initial_stage": 3,
+        "recovery": true,
+        "sha256": "b9dafc850f29449adcf6e79bd619920661063eefa21282b51ebcb099a5e18566",
+        "wall_s": 5.706016302108765
+      },
+      {
+        "seed": 40084,
+        "file": "episode_40084.npz",
+        "steps": 161,
+        "success": true,
+        "initial_stage": 9,
+        "recovery": true,
+        "sha256": "affe86b0ebbf74dc59d02e30568fa7d48e7534938a6429e6b24a63da1428d425",
+        "wall_s": 0.9070925712585449
+      },
+      {
+        "seed": 40085,
+        "file": "episode_40085.npz",
+        "steps": 1438,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": true,
+        "sha256": "8fb8e4c61cfe6058be2a4b1442556f5ae9ff44e0af4c18cb48e8ff02c91bca6d",
+        "wall_s": 7.096432447433472
+      },
+      {
+        "seed": 40086,
+        "file": "episode_40086.npz",
+        "steps": 171,
+        "success": true,
+        "initial_stage": 9,
+        "recovery": true,
+        "sha256": "8115462acf811d73b2052567b155dbca852cd9184c439fe3a31ccaf3f2dd0069",
+        "wall_s": 0.9639320373535156
+      },
+      {
+        "seed": 40087,
+        "file": "episode_40087.npz",
+        "steps": 1275,
+        "success": true,
+        "initial_stage": 2,
+        "recovery": true,
+        "sha256": "47472a6431623f08337266645a1b9f620cd96ec418ce774f7fd71c19f59ebfa4",
+        "wall_s": 6.348431348800659
+      },
+      {
+        "seed": 40088,
+        "file": "episode_40088.npz",
+        "steps": 169,
+        "success": true,
+        "initial_stage": 9,
+        "recovery": true,
+        "sha256": "07b62e52973f6ceaa023844aa9aacbce9b625c7742de8c6a6a804e799caf7e2c",
+        "wall_s": 0.9571530818939209
+      },
+      {
+        "seed": 40089,
+        "file": "episode_40089.npz",
+        "steps": 430,
+        "success": true,
+        "initial_stage": 7,
+        "recovery": true,
+        "sha256": "2e2f5dafcb32d3d2e24911c213d5aa7fdc4cc166d997a561dd52a24eca61fa6f",
+        "wall_s": 2.2273638248443604
+      },
+      {
+        "seed": 40090,
+        "file": "episode_40090.npz",
+        "steps": 780,
+        "success": true,
+        "initial_stage": 5,
+        "recovery": true,
+        "sha256": "782898a483d3f40e9cebc25461591405e6fffa98f4e69f02ef3f791c1268bcf2",
+        "wall_s": 4.190114974975586
+      },
+      {
+        "seed": 40091,
+        "file": "episode_40091.npz",
+        "steps": 1424,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": true,
+        "sha256": "7b04fc469f33d98b795ecd6b17e83cad161b603f1b179361c734382e0e0ab465",
+        "wall_s": 7.055105447769165
+      },
+      {
+        "seed": 40092,
+        "file": "episode_40092.npz",
+        "steps": 953,
+        "success": true,
+        "initial_stage": 4,
+        "recovery": true,
+        "sha256": "ddb2ee2f7f3b9c2d8e296123449acdc4a38d4e08a6363a6ab5ba0ed4c55bbd4a",
+        "wall_s": 4.897856712341309
+      },
+      {
+        "seed": 40093,
+        "file": "episode_40093.npz",
+        "steps": 787,
+        "success": true,
+        "initial_stage": 5,
+        "recovery": true,
+        "sha256": "f70f994de52e4608f3df3de12016626cd42ec98e0a9a9df2c1106302350baa26",
+        "wall_s": 4.246711015701294
+      },
+      {
+        "seed": 40094,
+        "file": "episode_40094.npz",
+        "steps": 1165,
+        "success": true,
+        "initial_stage": 3,
+        "recovery": true,
+        "sha256": "7c2699e171dde7fc33e733442f046d150b119637530a87ad7ace0e377909c4b0",
+        "wall_s": 5.738363742828369
+      },
+      {
+        "seed": 40095,
+        "file": "episode_40095.npz",
+        "steps": 958,
+        "success": true,
+        "initial_stage": 4,
+        "recovery": true,
+        "sha256": "e9aca38414169e2cf68552198d0940f54dbc12110de2ee7e93ed4148fe146994",
+        "wall_s": 4.8585593700408936
+      },
+      {
+        "seed": 40096,
+        "file": "episode_40096.npz",
+        "steps": 167,
+        "success": true,
+        "initial_stage": 9,
+        "recovery": true,
+        "sha256": "1a38c4ff0d786d18545fa8659edf0706bbafcfdb10e9f5f40bbb66301f9e389a",
+        "wall_s": 0.9448108673095703
+      },
+      {
+        "seed": 40097,
+        "file": "episode_40097.npz",
+        "steps": 230,
+        "success": true,
+        "initial_stage": 8,
+        "recovery": true,
+        "sha256": "fbbcfc98b448df0d8a3fa34e23f5f97cd73207a2258807fb3827af926defefa3",
+        "wall_s": 1.2695167064666748
+      },
+      {
+        "seed": 40098,
+        "file": "episode_40098.npz",
+        "steps": 1297,
+        "success": true,
+        "initial_stage": 2,
+        "recovery": true,
+        "sha256": "71bd2d274cfd3b7aff1c466e293e370f7642aef87e3f5daa0aa0ccdcb4f3d664",
+        "wall_s": 6.361226558685303
+      },
+      {
+        "seed": 40099,
+        "file": "episode_40099.npz",
+        "steps": 156,
+        "success": true,
+        "initial_stage": 9,
+        "recovery": true,
+        "sha256": "0b50887c5cc8cbb86502cc594e2528f18f4c45528c502996b7a3c478494626d7",
+        "wall_s": 1.5069210529327393
+      },
+      {
+        "seed": 40100,
+        "file": "episode_40100.npz",
+        "steps": 1423,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": true,
+        "sha256": "5bfe79a9140a9f55991bfddf8d6cf4a7c18c1e262273d76c4c1589684d3a358d",
+        "wall_s": 7.218399524688721
+      },
+      {
+        "seed": 40101,
+        "file": "episode_40101.npz",
+        "steps": 418,
+        "success": true,
+        "initial_stage": 7,
+        "recovery": true,
+        "sha256": "16cf35b60a4b7acff74be083107c12a5b860d2c645e12ba774f85670728285e7",
+        "wall_s": 2.1653056144714355
+      },
+      {
+        "seed": 40102,
+        "file": "episode_40102.npz",
+        "steps": 947,
+        "success": true,
+        "initial_stage": 4,
+        "recovery": true,
+        "sha256": "e114de0350a5a6556bcb5701af5515f10c59876c636c5d0b7d9f8a451410ee2a",
+        "wall_s": 4.774123191833496
+      },
+      {
+        "seed": 40103,
+        "file": "episode_40103.npz",
+        "steps": 950,
+        "success": true,
+        "initial_stage": 4,
+        "recovery": true,
+        "sha256": "449517a49cc5262ac3235a66769421ca72b67fc749741dcda44d6facf45756b7",
+        "wall_s": 4.845892667770386
+      },
+      {
+        "seed": 40104,
+        "file": "episode_40104.npz",
+        "steps": 1155,
+        "success": true,
+        "initial_stage": 3,
+        "recovery": true,
+        "sha256": "482949cbbc59c61adac104ff9b83e61564eb0a779d06e666392d6d0fbd2a0eba",
+        "wall_s": 5.740636348724365
+      },
+      {
+        "seed": 40105,
+        "file": "episode_40105.npz",
+        "steps": 226,
+        "success": true,
+        "initial_stage": 8,
+        "recovery": true,
+        "sha256": "dba5983837fbec0b09f61dfae2d74406a9a3827531b0c6505832c2b75f9bff16",
+        "wall_s": 1.244786024093628
+      },
+      {
+        "seed": 40106,
+        "file": "episode_40106.npz",
+        "steps": 784,
+        "success": true,
+        "initial_stage": 5,
+        "recovery": true,
+        "sha256": "adec0efb9eee73d079ddfb1635d0516b13c5659a7e3f87181a315e1598bb2f9a",
+        "wall_s": 4.263394832611084
+      },
+      {
+        "seed": 40107,
+        "file": "episode_40107.npz",
+        "steps": 1404,
+        "success": true,
+        "initial_stage": 1,
+        "recovery": true,
+        "sha256": "864653ec64c1e5073a596149f7aaa9f686f4a41edd47d1806ab0e7b272fe53fe",
+        "wall_s": 6.947321653366089
+      },
+      {
+        "seed": 40108,
+        "file": "episode_40108.npz",
+        "steps": 767,
+        "success": true,
+        "initial_stage": 5,
+        "recovery": true,
+        "sha256": "53f2f6336c58a0ed3766f3760b94f6d84902cf3b1279ad002707812408ac0485",
+        "wall_s": 4.183682441711426
+      },
+      {
+        "seed": 40109,
+        "file": "episode_40109.npz",
+        "steps": 424,
+        "success": true,
+        "initial_stage": 7,
+        "recovery": true,
+        "sha256": "7275d10521a861cf6403d35d6696d909f839de2bb41634f6a579a64456b99235",
+        "wall_s": 2.1966047286987305
+      },
+      {
+        "seed": 40110,
+        "file": "episode_40110.npz",
+        "steps": 1280,
+        "success": true,
+        "initial_stage": 2,
+        "recovery": true,
+        "sha256": "2aa5c6e6bdb2d1a847ea634a02f892a1d1f2219438d5c987641d048d6a7477f1",
+        "wall_s": 6.330166578292847
+      },
+      {
+        "seed": 40111,
+        "file": "episode_40111.npz",
+        "steps": 955,
+        "success": true,
+        "initial_stage": 4,
+        "recovery": true,
+        "sha256": "402a7a948ae0aacabca5e90bc0241069e793d148a5ea36eeef5bd9c4ef194404",
+        "wall_s": 4.806932687759399
+      },
+      {
+        "seed": 40112,
+        "file": "episode_40112.npz",
+        "steps": 616,
+        "success": true,
+        "initial_stage": 6,
+        "recovery": true,
+        "sha256": "e36f3b143d4db07d6a595dce08269ea398ae34f88b009ef4b9d1f7fdbb65db7a",
+        "wall_s": 3.080444574356079
+      },
+      {
+        "seed": 40113,
+        "file": "episode_40113.npz",
+        "steps": 601,
+        "success": true,
+        "initial_stage": 6,
+        "recovery": true,
+        "sha256": "c33fb49bb065c6113be92d22cb7d42f8f5ee41b62beaea33b3cfd10e6fca320d",
+        "wall_s": 3.0140089988708496
+      },
+      {
+        "seed": 40114,
+        "file": "episode_40114.npz",
+        "steps": 430,
+        "success": true,
+        "initial_stage": 7,
+        "recovery": true,
+        "sha256": "1f60a78053873405e75a9dc4f1a98b73a979ceb9cea4396683df3a7a4f2e9f36",
+        "wall_s": 2.232872247695923
+      },
+      {
+        "seed": 40115,
+        "file": "episode_40115.npz",
+        "steps": 1287,
+        "success": true,
+        "initial_stage": 2,
+        "recovery": true,
+        "sha256": "fdef137093b26f667efff50732c510144dcd9caac474d9c025a525d8e5034e83",
+        "wall_s": 6.216257810592651
+      },
+      {
+        "seed": 40116,
+        "file": "episode_40116.npz",
+        "steps": 1410,
+        "success": true,
+        "initial_stage": 1,
+        "recovery": true,
+        "sha256": "aed3db337bf9689b93e5a908dd3adbb6616a4ca348eee4e364c85ed05f8be82c",
+        "wall_s": 7.118909597396851
+      },
+      {
+        "seed": 40117,
+        "file": "episode_40117.npz",
+        "steps": 165,
+        "success": true,
+        "initial_stage": 9,
+        "recovery": true,
+        "sha256": "b1bdd1c9b2e6034cf58a74d3258d95dcce8e4bf818893a9c556efe89d4a7eed0",
+        "wall_s": 1.3204565048217773
+      },
+      {
+        "seed": 40118,
+        "file": "episode_40118.npz",
+        "steps": 612,
+        "success": true,
+        "initial_stage": 6,
+        "recovery": true,
+        "sha256": "35f2ec2aa20387847e059707e5e09c9c53fa52976a0ca09d7cd46807092ddf50",
+        "wall_s": 3.041618585586548
+      },
+      {
+        "seed": 40119,
+        "file": "episode_40119.npz",
+        "steps": 1428,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": true,
+        "sha256": "5a0e69c70a97ec77197fca1334f14910d3b326cace026354ee43d1c3f6a0fdfe",
+        "wall_s": 7.024918079376221
+      },
+      {
+        "seed": 40120,
+        "file": "episode_40120.npz",
+        "steps": 1416,
+        "success": true,
+        "initial_stage": 1,
+        "recovery": true,
+        "sha256": "dda47bc1991e84d451d0eb226b9fd552d3fb47efc73ba63294a6c7e0be467f47",
+        "wall_s": 7.157773733139038
+      },
+      {
+        "seed": 40121,
+        "file": "episode_40121.npz",
+        "steps": 224,
+        "success": true,
+        "initial_stage": 8,
+        "recovery": true,
+        "sha256": "f803c8e2057e0d9c4bdce9b6901047641bec302a33b5b85fd2e5f5ac79cf8a19",
+        "wall_s": 1.2653462886810303
+      },
+      {
+        "seed": 40122,
+        "file": "episode_40122.npz",
+        "steps": 231,
+        "success": true,
+        "initial_stage": 8,
+        "recovery": true,
+        "sha256": "1a6c13a5ff42f8a5c95b0dd6831ce582e5957861ec41b51981a83bc45657a629",
+        "wall_s": 1.2724602222442627
+      },
+      {
+        "seed": 40123,
+        "file": "episode_40123.npz",
+        "steps": 965,
+        "success": true,
+        "initial_stage": 4,
+        "recovery": true,
+        "sha256": "bcb37536e16f890468f434444b04c55630228c850966d02e63d3fc055afe2b70",
+        "wall_s": 4.858896255493164
+      },
+      {
+        "seed": 40124,
+        "file": "episode_40124.npz",
+        "steps": 1428,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": true,
+        "sha256": "d5a02e6042be1ac0229f5ed41030df4d5a163f171f06a8b49431b71f22021e62",
+        "wall_s": 7.2492852210998535
+      },
+      {
+        "seed": 40125,
+        "file": "episode_40125.npz",
+        "steps": 1408,
+        "success": true,
+        "initial_stage": 1,
+        "recovery": true,
+        "sha256": "3764034eaa451cb7690923f2d922dd7e0aba94e96f99faefe51abf5ae6e0defd",
+        "wall_s": 6.98124885559082
+      },
+      {
+        "seed": 40126,
+        "file": "episode_40126.npz",
+        "steps": 1418,
+        "success": true,
+        "initial_stage": 1,
+        "recovery": true,
+        "sha256": "5091628504c18bb17f93ab004a896f9009e52111cad87a479098d361aeefe679",
+        "wall_s": 7.419008493423462
+      },
+      {
+        "seed": 40127,
+        "file": "episode_40127.npz",
+        "steps": 1416,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": true,
+        "sha256": "81a13df975e09a931cf72897db40c945c645b50377817fc7f6156dbd6de6ca42",
+        "wall_s": 7.0778045654296875
+      }
+    ],
+    "validation": [
+      {
+        "seed": 40048,
+        "file": "episode_40048.npz",
+        "steps": 1433,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "a6784ae51268045099691854324a452be8f8bfb68af5ea1de9dd34924ff4f0cd",
+        "wall_s": 7.379937648773193
+      },
+      {
+        "seed": 40049,
+        "file": "episode_40049.npz",
+        "steps": 1418,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "a17207b9d1c53059e32475f62396a3e4b64ec0b01739a4660070507059d37057",
+        "wall_s": 7.711133003234863
+      },
+      {
+        "seed": 40050,
+        "file": "episode_40050.npz",
+        "steps": 1414,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "e4220be1b43840e5d0d30eef156e10328a2de30dbd3fb26ee973455df5761985",
+        "wall_s": 7.081568717956543
+      },
+      {
+        "seed": 40051,
+        "file": "episode_40051.npz",
+        "steps": 1425,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "99c3a1078ac4e1368e83ed656f76a1abe0f1894e4af398cc1fac497ca33ce61a",
+        "wall_s": 7.0261313915252686
+      },
+      {
+        "seed": 40052,
+        "file": "episode_40052.npz",
+        "steps": 1435,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "ab64dd8a84d7938825a9ba3637e22252fb8638d964ce18cd35eb824277dc440f",
+        "wall_s": 7.244977235794067
+      },
+      {
+        "seed": 40053,
+        "file": "episode_40053.npz",
+        "steps": 1428,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "185e0bb3f0e748fb99814e18737966bcc006f1e3c0fde97ac00c262e45989ba1",
+        "wall_s": 7.107003927230835
+      },
+      {
+        "seed": 40054,
+        "file": "episode_40054.npz",
+        "steps": 1427,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "5cf0e82a9f9e83ce4b1ef92d331d2a8b82820bc7515e592d6132f43b78ce601b",
+        "wall_s": 7.1344895362854
+      },
+      {
+        "seed": 40055,
+        "file": "episode_40055.npz",
+        "steps": 1429,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "3f80db89ea20105dc57318a58eabb86cbdbc866efd20ba4a7440ae2f5dcbb92f",
+        "wall_s": 7.191246509552002
+      }
+    ],
+    "test": [
+      {
+        "seed": 40056,
+        "file": "episode_40056.npz",
+        "steps": 1435,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "7febfe93c13c827cfa8c894ef2e50eefb62182a6139a3a364d1b9a1c2362b97e",
+        "wall_s": 7.283393383026123
+      },
+      {
+        "seed": 40057,
+        "file": "episode_40057.npz",
+        "steps": 1425,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "1c66ec4a5901aebea0b18ba7f90256d6b912b31a1f0075cb1e107eb650b46178",
+        "wall_s": 7.1484010219573975
+      },
+      {
+        "seed": 40058,
+        "file": "episode_40058.npz",
+        "steps": 1428,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "50d00126880d4e304a2da92e1e0cdfece2ce1f1fb41c877e926ac4cff17bb8d1",
+        "wall_s": 7.103745222091675
+      },
+      {
+        "seed": 40059,
+        "file": "episode_40059.npz",
+        "steps": 1409,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "c5032736dcba0bf170dc1b6df1e7d711b1a2e26ebb95230774eb93fa850a00c9",
+        "wall_s": 7.01685905456543
+      },
+      {
+        "seed": 40060,
+        "file": "episode_40060.npz",
+        "steps": 1409,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "c35327a161a490c083422fdf142c1fd74c0e27a54086ccb6707a5fe3af75de10",
+        "wall_s": 7.0822577476501465
+      },
+      {
+        "seed": 40061,
+        "file": "episode_40061.npz",
+        "steps": 1443,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "90f0f15fc3c06f31e54e9ba2efb87712f2907a3522c8c576035d0551482f744d",
+        "wall_s": 7.163034677505493
+      },
+      {
+        "seed": 40062,
+        "file": "episode_40062.npz",
+        "steps": 1436,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "b09bc8c3d797c64782f1f1fefd42277ac76f14fbf4059bd92fbb45fa1468f50e",
+        "wall_s": 7.293514728546143
+      },
+      {
+        "seed": 40063,
+        "file": "episode_40063.npz",
+        "steps": 1432,
+        "success": true,
+        "initial_stage": 0,
+        "recovery": false,
+        "sha256": "31807abb251b547c9b14cc130d58a24010af63f229980a6b59b2fe1c9ab384d3",
+        "wall_s": 7.17849326133728
+      }
+    ]
+  },
+  "variation": "fixed nine surface targets; randomized safe observation stations, starts/yaw, air packet delay 1-3 ticks and 5 percent drop",
+  "recovery": "64 independently seeded stopped-state stage starts in TRAIN only; not on-policy DAgger",
+  "scene": "one approximate C919; no different-aircraft generalization"
+}

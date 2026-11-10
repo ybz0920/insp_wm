@@ -1,0 +1,17 @@
+{
+  "render_asset": "c919_apron.glb",
+  "collision_asset": "collision.glb",
+  "up": [
+    0,
+    1,
+    0
+  ],
+  "front": [
+    0,
+    0,
+    -1
+  ],
+  "units_to_meters": 1.0,
+  "requires_lighting": true,
+  "is_collidable": true
+}

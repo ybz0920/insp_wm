@@ -1,0 +1,47 @@
+[
+  {
+    "tick": 17,
+    "time_s": 3.4000000000000004,
+    "message": "neural observed 1/9"
+  },
+  {
+    "tick": 149,
+    "time_s": 29.8,
+    "message": "neural observed 2/9"
+  },
+  {
+    "tick": 295,
+    "time_s": 59.0,
+    "message": "neural observed 3/9"
+  },
+  {
+    "tick": 406,
+    "time_s": 81.2,
+    "message": "neural observed 4/9"
+  },
+  {
+    "tick": 701,
+    "time_s": 140.20000000000002,
+    "message": "neural observed 5/9"
+  },
+  {
+    "tick": 966,
+    "time_s": 193.20000000000002,
+    "message": "neural observed 6/9"
+  },
+  {
+    "tick": 1045,
+    "time_s": 209.0,
+    "message": "neural observed 7/9"
+  },
+  {
+    "tick": 1373,
+    "time_s": 274.6,
+    "message": "neural observed 8/9"
+  },
+  {
+    "tick": 1461,
+    "time_s": 292.2,
+    "message": "neural observed 9/9"
+  }
+]

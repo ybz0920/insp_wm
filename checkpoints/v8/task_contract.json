@@ -1,0 +1,321 @@
+{
+  "task_version": "c919_whole_perimeter_nine_v1",
+  "targets": [
+    {
+      "id": "T1",
+      "group": "nose",
+      "label": "机头",
+      "component": "fuselage",
+      "center": [
+        18.903811928314227,
+        2.9490583999006668,
+        6.685580087088127e-17
+      ],
+      "normal": [
+        0.3598943276597842,
+        -0.9318692412619407,
+        0.04577980022026044
+      ],
+      "owner": "ground",
+      "patch_radius_m": 0.18,
+      "meaning": "surface inspection target, never a robot destination"
+    },
+    {
+      "id": "T2",
+      "group": "left_front_fuselage",
+      "label": "左前机身",
+      "component": "fuselage",
+      "center": [
+        11.997260699353436,
+        3.98,
+        -1.9367853696946844
+      ],
+      "normal": [
+        0.04324065495989066,
+        -0.04902178061879732,
+        -0.9978612683051699
+      ],
+      "owner": "ground",
+      "patch_radius_m": 0.18,
+      "meaning": "surface inspection target, never a robot destination"
+    },
+    {
+      "id": "T3",
+      "group": "left_nacelle",
+      "label": "左发动机短舱",
+      "component": "left_nacelle",
+      "center": [
+        5.3,
+        2.0,
+        -7.48
+      ],
+      "normal": [
+        0.0,
+        0.049067674327420374,
+        -0.9987954562051722
+      ],
+      "owner": "ground",
+      "patch_radius_m": 0.18,
+      "meaning": "surface inspection target, never a robot destination"
+    },
+    {
+      "id": "T4",
+      "group": "left_outer_wing",
+      "label": "左外翼上表面",
+      "component": "left_wing",
+      "center": [
+        -5.1,
+        4.2288637202505415,
+        -14.695073409166573
+      ],
+      "normal": [
+        0.0,
+        0.997531461216154,
+        0.0702209647040319
+      ],
+      "owner": "air",
+      "patch_radius_m": 0.18,
+      "meaning": "surface inspection target, never a robot destination"
+    },
+    {
+      "id": "T5",
+      "group": "left_tail",
+      "label": "左水平尾翼",
+      "component": "left_horizontal_tail",
+      "center": [
+        -17.0,
+        5.677798165137614,
+        -4.707339449541285
+      ],
+      "normal": [
+        -0.0,
+        0.9960377053144617,
+        0.08893193797450552
+      ],
+      "owner": "air",
+      "patch_radius_m": 0.18,
+      "meaning": "surface inspection target, never a robot destination"
+    },
+    {
+      "id": "T6",
+      "group": "right_tail",
+      "label": "右水平尾翼",
+      "component": "right_horizontal_tail",
+      "center": [
+        -17.0,
+        5.677798165137614,
+        4.707339449541284
+      ],
+      "normal": [
+        0.0,
+        0.9960377053144617,
+        -0.08893193797450552
+      ],
+      "owner": "air",
+      "patch_radius_m": 0.18,
+      "meaning": "surface inspection target, never a robot destination"
+    },
+    {
+      "id": "T7",
+      "group": "right_outer_wing",
+      "label": "右外翼上表面",
+      "component": "right_wing",
+      "center": [
+        -5.1,
+        4.2288637202505415,
+        14.695073409166573
+      ],
+      "normal": [
+        0.0,
+        0.997531461216154,
+        -0.0702209647040319
+      ],
+      "owner": "air",
+      "patch_radius_m": 0.18,
+      "meaning": "surface inspection target, never a robot destination"
+    },
+    {
+      "id": "T8",
+      "group": "right_nacelle",
+      "label": "右发动机短舱",
+      "component": "right_nacelle",
+      "center": [
+        5.3,
+        2.0,
+        7.48
+      ],
+      "normal": [
+        -0.0,
+        0.049067674327420215,
+        0.9987954562051722
+      ],
+      "owner": "ground",
+      "patch_radius_m": 0.18,
+      "meaning": "surface inspection target, never a robot destination"
+    },
+    {
+      "id": "T9",
+      "group": "right_front_fuselage",
+      "label": "右前机身",
+      "component": "fuselage",
+      "center": [
+        11.997260699353436,
+        3.9800000000000004,
+        1.9367853696946844
+      ],
+      "normal": [
+        0.04324065495989065,
+        -0.04902178061879776,
+        0.9978612683051699
+      ],
+      "owner": "ground",
+      "patch_radius_m": 0.18,
+      "meaning": "surface inspection target, never a robot destination"
+    }
+  ],
+  "stages": [
+    {
+      "target_index": 0,
+      "owner": "ground",
+      "ground_station": [
+        25.063177894272933,
+        0.0,
+        0.2746788013215627
+      ],
+      "air_station": [
+        25.063177894272933,
+        8.5,
+        0.2746788013215627
+      ]
+    },
+    {
+      "target_index": 1,
+      "owner": "ground",
+      "ground_station": [
+        16.170223319193,
+        0.0,
+        -5.928230442915364
+      ],
+      "air_station": [
+        16.170223319193,
+        8.5,
+        -9.428230442915364
+      ]
+    },
+    {
+      "target_index": 2,
+      "owner": "ground",
+      "ground_station": [
+        9.3,
+        0.0,
+        -13.472772737231034
+      ],
+      "air_station": [
+        9.3,
+        8.5,
+        -16.972772737231033
+      ]
+    },
+    {
+      "target_index": 3,
+      "owner": "air",
+      "ground_station": [
+        -7.0,
+        0.0,
+        -22.0
+      ],
+      "air_station": [
+        -1.0999999999999996,
+        8.218989565115157,
+        -14.414189550350446
+      ]
+    },
+    {
+      "target_index": 4,
+      "owner": "air",
+      "ground_station": [
+        -23.0,
+        0.0,
+        -10.0
+      ],
+      "air_station": [
+        -13.0,
+        9.661948986395462,
+        -4.351611697643263
+      ]
+    },
+    {
+      "target_index": 5,
+      "owner": "air",
+      "ground_station": [
+        -23.0,
+        0.0,
+        10.0
+      ],
+      "air_station": [
+        -13.0,
+        10.657986691709922,
+        4.262679759668757
+      ]
+    },
+    {
+      "target_index": 6,
+      "owner": "air",
+      "ground_station": [
+        -7.0,
+        0.0,
+        22.0
+      ],
+      "air_station": [
+        -9.1,
+        10.214052487547466,
+        14.273747620942382
+      ]
+    },
+    {
+      "target_index": 7,
+      "owner": "ground",
+      "ground_station": [
+        9.3,
+        0.0,
+        13.472772737231034
+      ],
+      "air_station": [
+        9.3,
+        8.5,
+        16.972772737231033
+      ]
+    },
+    {
+      "target_index": 8,
+      "owner": "ground",
+      "ground_station": [
+        10.25670462911278,
+        0.0,
+        7.923952979525703
+      ],
+      "air_station": [
+        10.25670462911278,
+        8.5,
+        11.423952979525703
+      ]
+    },
+    {
+      "target_index": null,
+      "owner": null,
+      "ground_station": [
+        25.0,
+        0.0,
+        0.0
+      ],
+      "air_station": [
+        25.0,
+        8.5,
+        0.0
+      ]
+    }
+  ],
+  "use": "active whole-perimeter nine-site task; surface targets distinct from observation stations",
+  "clearance_m": 2.0,
+  "validation_run": "runs/whole_aircraft_v1"
+}

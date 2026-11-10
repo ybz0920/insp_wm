@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "checks": {
+    "all_nine_in_same_episode": true,
+    "all_stages_visited": true,
+    "completion_monotone": true,
+    "whole_ground_loop": true,
+    "return_within_original_035m_gate": true,
+    "stopped_within_original_008mps_gate": true,
+    "continuous_safety_passed": true,
+    "no_AStar": true,
+    "kinematic_limits_passed": true,
+    "evaluator_completed": true
+  },
+  "ground_winding_turns": -0.997280454827017,
+  "return_errors_m": [
+    0.15775443706598608,
+    0.09039119562993968
+  ],
+  "final_speeds_mps": [
+    0.051087580815535896,
+    0.0
+  ],
+  "path_lengths_m": [
+    161.17914416219767,
+    119.40142480200365
+  ],
+  "scope": "fixed engineering development case; nine representative targets, not full surface coverage or generalization"
+}
